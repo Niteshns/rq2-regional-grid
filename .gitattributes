@@ -1,0 +1,8 @@
+# Keep the exact bytes used for source checksums and the RQ3 comparison.
+inputs/data/*/raw/** -text
+inputs/data/shared/pue_registry.csv -text
+outputs/**/*.csv -text
+outputs/**/*.json -text
+docs/INDICATOR_CONTRACT.md -text
+docs/COMPARABILITY_EXCEPTIONS.md -text
+docs/rq3_handover.sha256 -text

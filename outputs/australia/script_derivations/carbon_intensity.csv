@@ -1,0 +1,6 @@
+indicator_id,zone,year,value,unit,formula,inputs
+C1,NEM,2021,677.2434,gCO₂e/kWh,"1000 x sum(TOTAL_EMISSIONS) / sum(TOTAL_SENT_OUT_ENERGY) over all 365 days of calendar 2021, REGIONID=NEM; tCO2e/MWh x 1000 -> gCO₂e/kWh",au_nem_aemo_cdeii (365 daily NEM rows)
+C1,NEM,2022,640.9479,gCO₂e/kWh,"1000 x sum(TOTAL_EMISSIONS) / sum(TOTAL_SENT_OUT_ENERGY) over all 365 days of calendar 2022, REGIONID=NEM; tCO2e/MWh x 1000 -> gCO₂e/kWh",au_nem_aemo_cdeii (365 daily NEM rows)
+C1,NEM,2023,610.0272,gCO₂e/kWh,"1000 x sum(TOTAL_EMISSIONS) / sum(TOTAL_SENT_OUT_ENERGY) over all 365 days of calendar 2023, REGIONID=NEM; tCO2e/MWh x 1000 -> gCO₂e/kWh",au_nem_aemo_cdeii (365 daily NEM rows)
+C1,NEM,2024,608.5409,gCO₂e/kWh,"1000 x sum(TOTAL_EMISSIONS) / sum(TOTAL_SENT_OUT_ENERGY) over all 366 days of calendar 2024, REGIONID=NEM; tCO2e/MWh x 1000 -> gCO₂e/kWh",au_nem_aemo_cdeii (366 daily NEM rows)
+C1,NEM,2025,574.5076,gCO₂e/kWh,"1000 x sum(TOTAL_EMISSIONS) / sum(TOTAL_SENT_OUT_ENERGY) over all 365 days of calendar 2025, REGIONID=NEM; tCO2e/MWh x 1000 -> gCO₂e/kWh",au_nem_aemo_cdeii (365 daily NEM rows)

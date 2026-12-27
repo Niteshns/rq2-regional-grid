@@ -1,0 +1,17 @@
+load_factor,mature_load_realisation,peak_demand_mw,peak_demand_gw,rated_capacity_mw,rated_capacity_gw,oxford_published_pair,in_operator_requested_band
+0.7,0.55,935.71,0.93571,1701.3,1.7013,NO -- synthetic combination,YES
+0.7,0.56,935.71,0.93571,1670.92,1.67092,NO -- synthetic combination,NO
+0.7,0.615,935.71,0.93571,1521.49,1.52149,NO -- synthetic combination,YES
+0.7,0.68,935.71,0.93571,1376.05,1.37605,NO -- synthetic combination,YES
+0.75,0.55,873.33,0.87333,1587.88,1.58788,NO -- synthetic combination,NO
+0.75,0.56,873.33,0.87333,1559.52,1.55952,NO -- synthetic combination,NO
+0.75,0.615,873.33,0.87333,1420.05,1.42005,NO -- synthetic combination,NO
+0.75,0.68,873.33,0.87333,1284.31,1.28431,YES,NO
+0.8,0.55,818.75,0.81875,1488.64,1.48864,NO -- synthetic combination,YES
+0.8,0.56,818.75,0.81875,1462.05,1.46205,YES,NO
+0.8,0.615,818.75,0.81875,1331.3,1.3313,NO -- synthetic combination,YES
+0.8,0.68,818.75,0.81875,1204.04,1.20404,NO -- synthetic combination,YES
+0.85,0.55,770.59,0.77059,1401.07,1.40107,YES,YES
+0.85,0.56,770.59,0.77059,1376.05,1.37605,NO -- synthetic combination,NO
+0.85,0.615,770.59,0.77059,1252.99,1.25299,NO -- synthetic combination,YES
+0.85,0.68,770.59,0.77059,1133.22,1.13322,NO -- synthetic combination,YES

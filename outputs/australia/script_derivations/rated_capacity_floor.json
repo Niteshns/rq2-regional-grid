@@ -1,0 +1,214 @@
+{
+ "total_average_demand_mw": 655.0,
+ "total_average_demand_gw": 0.655,
+ "results": [
+  {
+   "data_centre_type": "Hyperscaler",
+   "load_factor": 0.75,
+   "mature_load_realisation": 0.68,
+   "peak_demand_mw": 873.3333333333334,
+   "rated_capacity_mw": 1284.313725490196,
+   "peak_demand_gw": 0.8733333333333334,
+   "rated_capacity_gw": 1.284313725490196
+  },
+  {
+   "data_centre_type": "Co-locator",
+   "load_factor": 0.85,
+   "mature_load_realisation": 0.55,
+   "peak_demand_mw": 770.5882352941177,
+   "rated_capacity_mw": 1401.0695187165775,
+   "peak_demand_gw": 0.7705882352941177,
+   "rated_capacity_gw": 1.4010695187165774
+  },
+  {
+   "data_centre_type": "Edge/Telco/Enterprise/Other",
+   "load_factor": 0.8,
+   "mature_load_realisation": 0.56,
+   "peak_demand_mw": 818.75,
+   "rated_capacity_mw": 1462.0535714285713,
+   "peak_demand_gw": 0.81875,
+   "rated_capacity_gw": 1.4620535714285714
+  }
+ ],
+ "peak_demand_low_mw": 770.5882352941177,
+ "peak_demand_high_mw": 873.3333333333334,
+ "peak_demand_midpoint_mw": 821.9607843137255,
+ "rated_capacity_low_mw": 1284.313725490196,
+ "rated_capacity_high_mw": 1462.0535714285713,
+ "rated_capacity_midpoint_mw": 1373.1836484593837,
+ "rated_capacity_low_gw": 1.284313725490196,
+ "rated_capacity_high_gw": 1.4620535714285714,
+ "rated_capacity_midpoint_gw": 1.3731836484593836,
+ "mature_load_realisation_central": 0.615,
+ "requested_capacity_low_mw": 1133.2179930795846,
+ "requested_capacity_high_mw": 1701.2987012987012,
+ "requested_capacity_central_mw": 1331.30081300813,
+ "published_capacity_addition_mw": 2750.0,
+ "published_capacity_mature_peak_demand_mw": 1691.25,
+ "implied_ramp_ratio": 0.48600785473095376,
+ "mix_weighted_rated_capacity_mw": 1348.023817481538,
+ "contract_capacity_factor": 0.7,
+ "grid_rows": [
+  {
+   "load_factor": 0.7,
+   "mature_load_realisation": 0.55,
+   "peak_demand_mw": 935.71,
+   "peak_demand_gw": 0.93571,
+   "rated_capacity_mw": 1701.3,
+   "rated_capacity_gw": 1.7013,
+   "oxford_published_pair": "NO -- synthetic combination",
+   "in_operator_requested_band": "YES"
+  },
+  {
+   "load_factor": 0.7,
+   "mature_load_realisation": 0.56,
+   "peak_demand_mw": 935.71,
+   "peak_demand_gw": 0.93571,
+   "rated_capacity_mw": 1670.92,
+   "rated_capacity_gw": 1.67092,
+   "oxford_published_pair": "NO -- synthetic combination",
+   "in_operator_requested_band": "NO"
+  },
+  {
+   "load_factor": 0.7,
+   "mature_load_realisation": 0.615,
+   "peak_demand_mw": 935.71,
+   "peak_demand_gw": 0.93571,
+   "rated_capacity_mw": 1521.49,
+   "rated_capacity_gw": 1.52149,
+   "oxford_published_pair": "NO -- synthetic combination",
+   "in_operator_requested_band": "YES"
+  },
+  {
+   "load_factor": 0.7,
+   "mature_load_realisation": 0.68,
+   "peak_demand_mw": 935.71,
+   "peak_demand_gw": 0.93571,
+   "rated_capacity_mw": 1376.05,
+   "rated_capacity_gw": 1.37605,
+   "oxford_published_pair": "NO -- synthetic combination",
+   "in_operator_requested_band": "YES"
+  },
+  {
+   "load_factor": 0.75,
+   "mature_load_realisation": 0.55,
+   "peak_demand_mw": 873.33,
+   "peak_demand_gw": 0.87333,
+   "rated_capacity_mw": 1587.88,
+   "rated_capacity_gw": 1.58788,
+   "oxford_published_pair": "NO -- synthetic combination",
+   "in_operator_requested_band": "NO"
+  },
+  {
+   "load_factor": 0.75,
+   "mature_load_realisation": 0.56,
+   "peak_demand_mw": 873.33,
+   "peak_demand_gw": 0.87333,
+   "rated_capacity_mw": 1559.52,
+   "rated_capacity_gw": 1.55952,
+   "oxford_published_pair": "NO -- synthetic combination",
+   "in_operator_requested_band": "NO"
+  },
+  {
+   "load_factor": 0.75,
+   "mature_load_realisation": 0.615,
+   "peak_demand_mw": 873.33,
+   "peak_demand_gw": 0.87333,
+   "rated_capacity_mw": 1420.05,
+   "rated_capacity_gw": 1.42005,
+   "oxford_published_pair": "NO -- synthetic combination",
+   "in_operator_requested_band": "NO"
+  },
+  {
+   "load_factor": 0.75,
+   "mature_load_realisation": 0.68,
+   "peak_demand_mw": 873.33,
+   "peak_demand_gw": 0.87333,
+   "rated_capacity_mw": 1284.31,
+   "rated_capacity_gw": 1.28431,
+   "oxford_published_pair": "YES",
+   "in_operator_requested_band": "NO"
+  },
+  {
+   "load_factor": 0.8,
+   "mature_load_realisation": 0.55,
+   "peak_demand_mw": 818.75,
+   "peak_demand_gw": 0.81875,
+   "rated_capacity_mw": 1488.64,
+   "rated_capacity_gw": 1.48864,
+   "oxford_published_pair": "NO -- synthetic combination",
+   "in_operator_requested_band": "YES"
+  },
+  {
+   "load_factor": 0.8,
+   "mature_load_realisation": 0.56,
+   "peak_demand_mw": 818.75,
+   "peak_demand_gw": 0.81875,
+   "rated_capacity_mw": 1462.05,
+   "rated_capacity_gw": 1.46205,
+   "oxford_published_pair": "YES",
+   "in_operator_requested_band": "NO"
+  },
+  {
+   "load_factor": 0.8,
+   "mature_load_realisation": 0.615,
+   "peak_demand_mw": 818.75,
+   "peak_demand_gw": 0.81875,
+   "rated_capacity_mw": 1331.3,
+   "rated_capacity_gw": 1.3313,
+   "oxford_published_pair": "NO -- synthetic combination",
+   "in_operator_requested_band": "YES"
+  },
+  {
+   "load_factor": 0.8,
+   "mature_load_realisation": 0.68,
+   "peak_demand_mw": 818.75,
+   "peak_demand_gw": 0.81875,
+   "rated_capacity_mw": 1204.04,
+   "rated_capacity_gw": 1.20404,
+   "oxford_published_pair": "NO -- synthetic combination",
+   "in_operator_requested_band": "YES"
+  },
+  {
+   "load_factor": 0.85,
+   "mature_load_realisation": 0.55,
+   "peak_demand_mw": 770.59,
+   "peak_demand_gw": 0.77059,
+   "rated_capacity_mw": 1401.07,
+   "rated_capacity_gw": 1.40107,
+   "oxford_published_pair": "YES",
+   "in_operator_requested_band": "YES"
+  },
+  {
+   "load_factor": 0.85,
+   "mature_load_realisation": 0.56,
+   "peak_demand_mw": 770.59,
+   "peak_demand_gw": 0.77059,
+   "rated_capacity_mw": 1376.05,
+   "rated_capacity_gw": 1.37605,
+   "oxford_published_pair": "NO -- synthetic combination",
+   "in_operator_requested_band": "NO"
+  },
+  {
+   "load_factor": 0.85,
+   "mature_load_realisation": 0.615,
+   "peak_demand_mw": 770.59,
+   "peak_demand_gw": 0.77059,
+   "rated_capacity_mw": 1252.99,
+   "rated_capacity_gw": 1.25299,
+   "oxford_published_pair": "NO -- synthetic combination",
+   "in_operator_requested_band": "YES"
+  },
+  {
+   "load_factor": 0.85,
+   "mature_load_realisation": 0.68,
+   "peak_demand_mw": 770.59,
+   "peak_demand_gw": 0.77059,
+   "rated_capacity_mw": 1133.22,
+   "rated_capacity_gw": 1.13322,
+   "oxford_published_pair": "NO -- synthetic combination",
+   "in_operator_requested_band": "YES"
+  }
+ ],
+ "capacity_factor_excluded": true
+}

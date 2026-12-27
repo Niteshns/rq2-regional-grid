@@ -1,0 +1,7 @@
+rank,price_area,volume_kwh,volume_twh,share_pct,year,source_file,calculation
+1,NO3,821617439.073,0.821617,41.2179,2024,no7_elhub_norway_data_centre_consumption_by_price_area_day_2024_2026-08-03.csv,sum(VOLUME_KWH by PRICE_AREA) / national sum
+2,NO4,626178166.471,0.626178,31.4133,2024,no7_elhub_norway_data_centre_consumption_by_price_area_day_2024_2026-08-03.csv,sum(VOLUME_KWH by PRICE_AREA) / national sum
+3,NO1,356599334.507,0.356599,17.8894,2024,no7_elhub_norway_data_centre_consumption_by_price_area_day_2024_2026-08-03.csv,sum(VOLUME_KWH by PRICE_AREA) / national sum
+4,NO2,157863671.452,0.157864,7.9195,2024,no7_elhub_norway_data_centre_consumption_by_price_area_day_2024_2026-08-03.csv,sum(VOLUME_KWH by PRICE_AREA) / national sum
+5,NO5,31092552.422,0.031093,1.5598,2024,no7_elhub_norway_data_centre_consumption_by_price_area_day_2024_2026-08-03.csv,sum(VOLUME_KWH by PRICE_AREA) / national sum
+TOTAL,NO1-NO5,1993351163.925,1.993351,100.0000,2024,no7_elhub_norway_data_centre_consumption_by_price_area_day_2024_2026-08-03.csv,sum across all five price areas

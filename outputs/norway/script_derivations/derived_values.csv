@@ -1,0 +1,46 @@
+indicator_id,zone,year,value,unit,formula,inputs
+A1,NO,2022,0.829309,TWh/yr,"sum(Elhub daily VOLUME_KWH, all price areas) / 1e9",no_elhub_dc_price_area (365 days)
+B1,NO,2022,0.6659,%,"100 x A1(Elhub) / SSB 08307 net_consumption_gwh, same year",no_elhub_dc_price_area / no_ssb_08307
+B2,NO1,2022,12.6923,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+B2,NO2,2022,22.8797,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+B2,NO3,2022,45.8528,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+B2,NO4,2022,13.2333,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+B2,NO5,2022,5.3418,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+A1,NO,2023,1.395967,TWh/yr,"sum(Elhub daily VOLUME_KWH, all price areas) / 1e9",no_elhub_dc_price_area (365 days)
+B1,NO,2023,1.1036,%,"100 x A1(Elhub) / SSB 08307 net_consumption_gwh, same year",no_elhub_dc_price_area / no_ssb_08307
+B2,NO1,2023,9.8502,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+B2,NO2,2023,7.0393,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+B2,NO3,2023,37.944,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+B2,NO4,2023,40.9348,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+B2,NO5,2023,4.2318,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+A1,NO,2024,1.993359,TWh/yr,"sum(Elhub daily VOLUME_KWH, all price areas) / 1e9",no_elhub_dc_price_area (366 days)
+B1,NO,2024,1.5414,%,"100 x A1(Elhub) / SSB 08307 net_consumption_gwh, same year",no_elhub_dc_price_area / no_ssb_08307
+B2,NO1,2024,17.8897,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+B2,NO2,2024,7.9195,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+B2,NO3,2024,41.2177,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+B2,NO4,2024,31.4132,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+B2,NO5,2024,1.5598,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+A1,NO,2025,3.166903,TWh/yr,"sum(Elhub daily VOLUME_KWH, all price areas) / 1e9",no_elhub_dc_price_area (365 days)
+B1,NO,2025,2.4337,%,"100 x A1(Elhub) / SSB 08307 net_consumption_gwh, same year",no_elhub_dc_price_area / no_ssb_08307
+B2,NO1,2025,26.8214,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+B2,NO2,2025,7.2824,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+B2,NO3,2025,42.5487,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+B2,NO4,2025,22.4951,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+B2,NO5,2025,0.8524,% in top zone,100 x sum(VOLUME_KWH for price area) / national sum,no_elhub_dc_price_area
+C1,NO,2022,29.604,gCO₂e/kWh,"Ember Norway production life-cycle CO₂e intensity, read directly",ember_yearly_global
+C1,NO,2023,30.45,gCO₂e/kWh,"Ember Norway production life-cycle CO₂e intensity, read directly",ember_yearly_global
+C1,NO,2024,29.648,gCO₂e/kWh,"Ember Norway production life-cycle CO₂e intensity, read directly",ember_yearly_global
+C1,NO,2025,28.059,gCO₂e/kWh,"Ember Norway production life-cycle CO₂e intensity, read directly",ember_yearly_global
+D1,NO,2025,0.149,% shares,"Ember Norway generation share, fuel=Bioenergy",ember_yearly_global
+D1,NO,2025,0.0,% shares,"Ember Norway generation share, fuel=Coal",ember_yearly_global
+D1,NO,2025,0.56,% shares,"Ember Norway generation share, fuel=Gas",ember_yearly_global
+D1,NO,2025,90.015,% shares,"Ember Norway generation share, fuel=Hydro",ember_yearly_global
+D1,NO,2025,0.0,% shares,"Ember Norway generation share, fuel=Nuclear",ember_yearly_global
+D1,NO,2025,0.441,% shares,"Ember Norway generation share, fuel=Other fossil",ember_yearly_global
+D1,NO,2025,0.062,% shares,"Ember Norway generation share, fuel=Other renewables",ember_yearly_global
+D1,NO,2025,0.33,% shares,"Ember Norway generation share, fuel=Solar",ember_yearly_global
+D1,NO,2025,8.443,% shares,"Ember Norway generation share, fuel=Wind",ember_yearly_global
+C2,NO,2022,0.024551,MtCO₂e/yr,A1(Elhub) TWh x C1 gCO₂e/kWh / 1000 -> MtCO₂e; A1 series = Elhub metered (NOT the NVE estimate),no_elhub_dc_price_area x ember_yearly_global
+C2,NO,2023,0.042507,MtCO₂e/yr,A1(Elhub) TWh x C1 gCO₂e/kWh / 1000 -> MtCO₂e; A1 series = Elhub metered (NOT the NVE estimate),no_elhub_dc_price_area x ember_yearly_global
+C2,NO,2024,0.059099,MtCO₂e/yr,A1(Elhub) TWh x C1 gCO₂e/kWh / 1000 -> MtCO₂e; A1 series = Elhub metered (NOT the NVE estimate),no_elhub_dc_price_area x ember_yearly_global
+C2,NO,2025,0.08886,MtCO₂e/yr,A1(Elhub) TWh x C1 gCO₂e/kWh / 1000 -> MtCO₂e; A1 series = Elhub metered (NOT the NVE estimate),no_elhub_dc_price_area x ember_yearly_global

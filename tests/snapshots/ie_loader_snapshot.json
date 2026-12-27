@@ -1,0 +1,1079 @@
+{
+ "banner": "11/11 indicators from real data; gaps: none",
+ "ember_vintage": 2025,
+ "gaps": [],
+ "records": [
+  {
+   "basis": "annual_energy:IE_cso_metered_facility_level Data-centre electricity use in Ireland, measured by grid meters (CSO).",
+   "convention_flags": [
+    "facility_level",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A1",
+   "notes": "Covers electricity taken from the grid only; on-site generation is not seen. Which sites count as data centres is the CSO's judgement. Metered use already includes cooling.",
+   "region": "IE",
+   "source_id": "ie_cso_mec02",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 1.238,
+   "year": 2015
+  },
+  {
+   "basis": "annual_energy:IE_cso_metered_facility_level Data-centre electricity use in Ireland, measured by grid meters (CSO).",
+   "convention_flags": [
+    "facility_level",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A1",
+   "notes": "Covers electricity taken from the grid only; on-site generation is not seen. Which sites count as data centres is the CSO's judgement. Metered use already includes cooling.",
+   "region": "IE",
+   "source_id": "ie_cso_mec02",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 1.48,
+   "year": 2016
+  },
+  {
+   "basis": "annual_energy:IE_cso_metered_facility_level Data-centre electricity use in Ireland, measured by grid meters (CSO).",
+   "convention_flags": [
+    "facility_level",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A1",
+   "notes": "Covers electricity taken from the grid only; on-site generation is not seen. Which sites count as data centres is the CSO's judgement. Metered use already includes cooling.",
+   "region": "IE",
+   "source_id": "ie_cso_mec02",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 1.76,
+   "year": 2017
+  },
+  {
+   "basis": "annual_energy:IE_cso_metered_facility_level Data-centre electricity use in Ireland, measured by grid meters (CSO).",
+   "convention_flags": [
+    "facility_level",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A1",
+   "notes": "Covers electricity taken from the grid only; on-site generation is not seen. Which sites count as data centres is the CSO's judgement. Metered use already includes cooling.",
+   "region": "IE",
+   "source_id": "ie_cso_mec02",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 2.18,
+   "year": 2018
+  },
+  {
+   "basis": "annual_energy:IE_cso_metered_facility_level Data-centre electricity use in Ireland, measured by grid meters (CSO).",
+   "convention_flags": [
+    "facility_level",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A1",
+   "notes": "Covers electricity taken from the grid only; on-site generation is not seen. Which sites count as data centres is the CSO's judgement. Metered use already includes cooling.",
+   "region": "IE",
+   "source_id": "ie_cso_mec02",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 2.488,
+   "year": 2019
+  },
+  {
+   "basis": "annual_energy:IE_cso_metered_facility_level Data-centre electricity use in Ireland, measured by grid meters (CSO).",
+   "convention_flags": [
+    "facility_level",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A1",
+   "notes": "Covers electricity taken from the grid only; on-site generation is not seen. Which sites count as data centres is the CSO's judgement. Metered use already includes cooling.",
+   "region": "IE",
+   "source_id": "ie_cso_mec02",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 3.027,
+   "year": 2020
+  },
+  {
+   "basis": "annual_energy:IE_cso_metered_facility_level Data-centre electricity use in Ireland, measured by grid meters (CSO).",
+   "convention_flags": [
+    "facility_level",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A1",
+   "notes": "Covers electricity taken from the grid only; on-site generation is not seen. Which sites count as data centres is the CSO's judgement. Metered use already includes cooling.",
+   "region": "IE",
+   "source_id": "ie_cso_mec02",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 4.01,
+   "year": 2021
+  },
+  {
+   "basis": "annual_energy:IE_cso_metered_facility_level Data-centre electricity use in Ireland, measured by grid meters (CSO).",
+   "convention_flags": [
+    "facility_level",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A1",
+   "notes": "Covers electricity taken from the grid only; on-site generation is not seen. Which sites count as data centres is the CSO's judgement. Metered use already includes cooling.",
+   "region": "IE",
+   "source_id": "ie_cso_mec02",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 5.271,
+   "year": 2022
+  },
+  {
+   "basis": "annual_energy:IE_cso_metered_facility_level Data-centre electricity use in Ireland, measured by grid meters (CSO).",
+   "convention_flags": [
+    "facility_level",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A1",
+   "notes": "Covers electricity taken from the grid only; on-site generation is not seen. Which sites count as data centres is the CSO's judgement. Metered use already includes cooling.",
+   "region": "IE",
+   "source_id": "ie_cso_mec02",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 6.336,
+   "year": 2023
+  },
+  {
+   "basis": "annual_energy:IE_cso_metered_facility_level Data-centre electricity use in Ireland, measured by grid meters (CSO).",
+   "convention_flags": [
+    "facility_level",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A1",
+   "notes": "Covers electricity taken from the grid only; on-site generation is not seen. Which sites count as data centres is the CSO's judgement. Metered use already includes cooling.",
+   "region": "IE",
+   "source_id": "ie_cso_mec02",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 6.969,
+   "year": 2024
+  },
+  {
+   "basis": "contracted_capacity:IE_data_centres Grid capacity contracted for data centres only (signed, not necessarily connected), Ireland.",
+   "convention_flags": [
+    "capacity_not_consumption",
+    "documentary",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A2",
+   "notes": "No official figure for connected data-centre capacity exists. EirGrid's other figures (about 2,100 MVA at transmission and 300 MVA at distribution level) also include other new large technology users. Same figure as B3.",
+   "region": "IE",
+   "source_id": "ie_eirgrid_dc_constrained_2026_05",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "GW",
+   "value": 2.0,
+   "year": 2026
+  },
+  {
+   "basis": "context:IE_unit_as_printed Grid capacity contracted at transmission level for data centres and other new large technology users combined, Ireland, 2025 (approximate, in MVA). Not data centres alone.",
+   "convention_flags": [
+    "capacity_not_consumption",
+    "documentary",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A2",
+   "notes": "Context only. Shown in MVA as published (unit_as_printed), never converted to MW or GW, and never added to other records.",
+   "region": "IE",
+   "source_id": "ie_eirgrid_airaa_2026_2035",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MVA",
+   "value": 2100.0,
+   "year": 2025
+  },
+  {
+   "basis": "context:IE_unit_as_printed Grid capacity contracted at distribution level (110 kV) for data centres and other new large technology users combined, Ireland, 2025 (approximate, in MVA). Separate from the transmission figure; never add the two.",
+   "convention_flags": [
+    "capacity_not_consumption",
+    "documentary",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A2",
+   "notes": "Context only. Shown in MVA as published (unit_as_printed), never converted to MW or GW, and never added to other records.",
+   "region": "IE",
+   "source_id": "ie_eirgrid_airaa_2026_2035",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MVA",
+   "value": 300.0,
+   "year": 2025
+  },
+  {
+   "basis": "projection_point:IE_airaa2026_median_dc_plus_ntl EirGrid median forecast of electricity use by data centres and other new large technology users combined, Ireland, 2025 (AIRAA 2026-2035).",
+   "convention_flags": [
+    "documentary",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A3",
+   "notes": "Start of the forecast range. No data-centre-only forecast is published. Replaces 9.41 TWh from the previous edition.",
+   "region": "IE",
+   "source_id": "ie_eirgrid_airaa_2026_2035_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 8.9115936,
+   "year": 2025
+  },
+  {
+   "basis": "projection_point:IE_airaa2026_median_dc_plus_ntl EirGrid median forecast of electricity use by data centres and other new large technology users combined, Ireland, 2034 (AIRAA 2026-2035).",
+   "convention_flags": [
+    "documentary",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A3",
+   "notes": "End of the forecast range. Replaces 14.56 TWh from the previous edition; EirGrid's 2035 figure is 16.17 TWh. The 31% share of total demand quoted for 2034 is from the previous edition and does not match these figures.",
+   "region": "IE",
+   "source_id": "ie_eirgrid_airaa_2026_2035_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 15.8104128,
+   "year": 2034
+  },
+  {
+   "basis": "context:IE_unit_as_printed Forecast 2035 demand of data centres and other new large technology users combined, Ireland, LOW scenario (EirGrid, in MVA). This is demand in MVA, not energy in TWh.",
+   "convention_flags": [
+    "capacity_not_consumption",
+    "documentary",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A3",
+   "notes": "Context only. Forecast demand shown in MVA as published (unit_as_printed), not energy; data centres and other new large technology users combined. Not the main A3 figure.",
+   "region": "IE",
+   "source_id": "ie_eirgrid_airaa_2026_2035_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MVA",
+   "value": 1402.0,
+   "year": 2035
+  },
+  {
+   "basis": "context:IE_unit_as_printed Forecast 2035 demand of data centres and other new large technology users combined, Ireland, MEDIAN scenario (EirGrid, in MVA). This is demand in MVA, not energy in TWh.",
+   "convention_flags": [
+    "capacity_not_consumption",
+    "documentary",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A3",
+   "notes": "Context only. Forecast demand shown in MVA as published (unit_as_printed), not energy; data centres and other new large technology users combined. Not the main A3 figure.",
+   "region": "IE",
+   "source_id": "ie_eirgrid_airaa_2026_2035_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MVA",
+   "value": 1870.0,
+   "year": 2035
+  },
+  {
+   "basis": "context:IE_unit_as_printed Forecast 2035 demand of data centres and other new large technology users combined, Ireland, HIGH scenario (EirGrid, in MVA). This is demand in MVA, not energy in TWh.",
+   "convention_flags": [
+    "capacity_not_consumption",
+    "documentary",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "A3",
+   "notes": "Context only. Forecast demand shown in MVA as published (unit_as_printed), not energy; data centres and other new large technology users combined. Not the main A3 figure.",
+   "region": "IE",
+   "source_id": "ie_eirgrid_airaa_2026_2035_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MVA",
+   "value": 2183.0,
+   "year": 2035
+  },
+  {
+   "basis": "annual_energy:IE_cso_dc_over_airaa_ter Data centres' metered electricity use (CSO) as a share of Ireland's total electricity requirement (EirGrid).",
+   "convention_flags": [
+    "facility_level",
+    "boundary_republic_only",
+    "documentary"
+   ],
+   "indicator_id": "B1",
+   "notes": "The total requirement of 30.86 TWh includes grid losses and on-site generation, so this share is lower than the CSO's share of metered use alone (11.188%); both are correct. Both parts are actual published figures for this year.",
+   "region": "IE",
+   "source_id": "ie_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 9.809,
+   "year": 2020
+  },
+  {
+   "basis": "annual_energy:IE_cso_dc_over_airaa_ter Data centres' metered electricity use (CSO) as a share of Ireland's total electricity requirement (EirGrid).",
+   "convention_flags": [
+    "facility_level",
+    "boundary_republic_only",
+    "documentary"
+   ],
+   "indicator_id": "B1",
+   "notes": "The total requirement of 32.16 TWh includes grid losses and on-site generation, so this share is lower than the CSO's share of metered use alone (14.067%); both are correct. Both parts are actual published figures for this year.",
+   "region": "IE",
+   "source_id": "ie_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 12.469,
+   "year": 2021
+  },
+  {
+   "basis": "annual_energy:IE_cso_dc_over_airaa_ter Data centres' metered electricity use (CSO) as a share of Ireland's total electricity requirement (EirGrid).",
+   "convention_flags": [
+    "facility_level",
+    "boundary_republic_only",
+    "documentary"
+   ],
+   "indicator_id": "B1",
+   "notes": "The total requirement of 33.03 TWh includes grid losses and on-site generation, so this share is lower than the CSO's share of metered use alone (17.673%); both are correct. Both parts are actual published figures for this year.",
+   "region": "IE",
+   "source_id": "ie_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 15.958,
+   "year": 2022
+  },
+  {
+   "basis": "annual_energy:IE_cso_dc_over_airaa_ter Data centres' metered electricity use (CSO) as a share of Ireland's total electricity requirement (EirGrid).",
+   "convention_flags": [
+    "facility_level",
+    "boundary_republic_only",
+    "documentary"
+   ],
+   "indicator_id": "B1",
+   "notes": "The total requirement of 33.93 TWh includes grid losses and on-site generation, so this share is lower than the CSO's share of metered use alone (20.719%); both are correct. Both parts are actual published figures for this year.",
+   "region": "IE",
+   "source_id": "ie_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 18.674,
+   "year": 2023
+  },
+  {
+   "basis": "annual_energy:IE_cso_dc_over_airaa_ter Data centres' metered electricity use (CSO) as a share of Ireland's total electricity requirement (EirGrid).",
+   "convention_flags": [
+    "facility_level",
+    "boundary_republic_only",
+    "documentary"
+   ],
+   "indicator_id": "B1",
+   "notes": "The total requirement of 35.2 TWh includes grid losses and on-site generation, so this share is lower than the CSO's share of metered use alone (21.844%); both are correct.",
+   "region": "IE",
+   "source_id": "ie_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 19.798,
+   "year": 2024
+  },
+  {
+   "basis": "system_peak:IE_contracted_dc_over_recorded_winter_peak 2026 data-centre contracted capacity as a share of Ireland's recorded 2024 winter peak demand (6024 MW).",
+   "convention_flags": [
+    "capacity_not_consumption",
+    "boundary_republic_only",
+    "documentary"
+   ],
+   "indicator_id": "B1",
+   "notes": "Proxy only. The numerator is 2 GW contracted in 2026. The denominator is the 6,024 MW winter peak in 2024. Exclude from coincident demand comparisons.",
+   "region": "IE",
+   "source_id": "ie_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 33.201,
+   "year": 2024
+  },
+  {
+   "basis": "spatial_concentration:IE_dublin_facility_count Share of Ireland's data centres located in Dublin, by number of facilities.",
+   "convention_flags": [
+    "documentary",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "B2",
+   "notes": "Counts facilities, not capacity or electricity use (CRU).",
+   "region": "IE",
+   "source_id": "ie_cru_2025236",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 97.0,
+   "year": 2025
+  },
+  {
+   "basis": "queued_contracted_requested_capacity:IE_contracted_dc_only Grid capacity with signed connection agreements for data centres, Ireland, May 2026.",
+   "convention_flags": [
+    "capacity_not_consumption",
+    "documentary",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "B3",
+   "notes": "Mostly in greater Dublin. Contracted is not built. Never add to the 6 GW of expressed interest.",
+   "region": "IE",
+   "source_id": "ie_eirgrid_dc_constrained_2026_05",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "GW",
+   "value": 2.0,
+   "year": 2026
+  },
+  {
+   "basis": "queued_contracted_requested_capacity:IE_queued_interest_not_contracted Further data-centre demand that developers have expressed interest in, Ireland, 2026.",
+   "convention_flags": [
+    "capacity_not_consumption",
+    "documentary",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "B3",
+   "notes": "Interest only: not a formal queue, not contracted and not built, with no timeframe given. Never add to the contracted figure.",
+   "region": "IE",
+   "source_id": "ie_eirgrid_dc_constrained_2026_05",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "GW",
+   "value": 6.0,
+   "year": 2026
+  },
+  {
+   "basis": "annual_carbon_intensity:IE_ember_production Average carbon intensity of electricity generated in Ireland (Ember production life-cycle CO₂e).",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C1",
+   "notes": "Republic of Ireland only, not Northern Ireland. Based on where electricity is generated; not calculated from the generation mix.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 440.036,
+   "year": 2015
+  },
+  {
+   "basis": "annual_carbon_intensity:IE_ember_production Average carbon intensity of electricity generated in Ireland (Ember production life-cycle CO₂e).",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C1",
+   "notes": "Republic of Ireland only, not Northern Ireland. Based on where electricity is generated; not calculated from the generation mix.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 442.442,
+   "year": 2016
+  },
+  {
+   "basis": "annual_carbon_intensity:IE_ember_production Average carbon intensity of electricity generated in Ireland (Ember production life-cycle CO₂e).",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C1",
+   "notes": "Republic of Ireland only, not Northern Ireland. Based on where electricity is generated; not calculated from the generation mix.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 404.125,
+   "year": 2017
+  },
+  {
+   "basis": "annual_carbon_intensity:IE_ember_production Average carbon intensity of electricity generated in Ireland (Ember production life-cycle CO₂e).",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C1",
+   "notes": "Republic of Ireland only, not Northern Ireland. Based on where electricity is generated; not calculated from the generation mix.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 362.371,
+   "year": 2018
+  },
+  {
+   "basis": "annual_carbon_intensity:IE_ember_production Average carbon intensity of electricity generated in Ireland (Ember production life-cycle CO₂e).",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C1",
+   "notes": "Republic of Ireland only, not Northern Ireland. Based on where electricity is generated; not calculated from the generation mix.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 311.759,
+   "year": 2019
+  },
+  {
+   "basis": "annual_carbon_intensity:IE_ember_production Average carbon intensity of electricity generated in Ireland (Ember production life-cycle CO₂e).",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C1",
+   "notes": "Republic of Ireland only, not Northern Ireland. Based on where electricity is generated; not calculated from the generation mix.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 291.387,
+   "year": 2020
+  },
+  {
+   "basis": "annual_carbon_intensity:IE_ember_production Average carbon intensity of electricity generated in Ireland (Ember production life-cycle CO₂e).",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C1",
+   "notes": "Republic of Ireland only, not Northern Ireland. Based on where electricity is generated; not calculated from the generation mix.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 352.079,
+   "year": 2021
+  },
+  {
+   "basis": "annual_carbon_intensity:IE_ember_production Average carbon intensity of electricity generated in Ireland (Ember production life-cycle CO₂e).",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C1",
+   "notes": "Republic of Ireland only, not Northern Ireland. Based on where electricity is generated; not calculated from the generation mix.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 330.778,
+   "year": 2022
+  },
+  {
+   "basis": "annual_carbon_intensity:IE_ember_production Average carbon intensity of electricity generated in Ireland (Ember production life-cycle CO₂e).",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C1",
+   "notes": "Republic of Ireland only, not Northern Ireland. Based on where electricity is generated; not calculated from the generation mix.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 282.435,
+   "year": 2023
+  },
+  {
+   "basis": "annual_carbon_intensity:IE_ember_production Average carbon intensity of electricity generated in Ireland (Ember production life-cycle CO₂e).",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C1",
+   "notes": "Republic of Ireland only, not Northern Ireland. Based on where electricity is generated; not calculated from the generation mix.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 270.689,
+   "year": 2024
+  },
+  {
+   "basis": "annual_carbon_intensity:IE_ember_production Average carbon intensity of electricity generated in Ireland (Ember production life-cycle CO₂e).",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C1",
+   "notes": "Republic of Ireland only, not Northern Ireland. Based on where electricity is generated; not calculated from the generation mix.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 256.639,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:IE_ember_production fuel=Bioenergy; share of Ireland's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not capacity; imports are excluded. Republic of Ireland only, not Northern Ireland.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 3.291,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:IE_ember_production fuel=Coal; share of Ireland's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not capacity; imports are excluded. Republic of Ireland only, not Northern Ireland.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 0.513,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:IE_ember_production fuel=Gas; share of Ireland's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not capacity; imports are excluded. Republic of Ireland only, not Northern Ireland.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 48.372,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:IE_ember_production fuel=Hydro; share of Ireland's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not capacity; imports are excluded. Republic of Ireland only, not Northern Ireland.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 2.098,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:IE_ember_production fuel=Nuclear; share of Ireland's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not capacity; imports are excluded. Republic of Ireland only, not Northern Ireland.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 0.0,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:IE_ember_production fuel=Other fossil; share of Ireland's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not capacity; imports are excluded. Republic of Ireland only, not Northern Ireland.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 2.969,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:IE_ember_production fuel=Other renewables; share of Ireland's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not capacity; imports are excluded. Republic of Ireland only, not Northern Ireland.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 0.0,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:IE_ember_production fuel=Solar; share of Ireland's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not capacity; imports are excluded. Republic of Ireland only, not Northern Ireland.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 4.808,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:IE_ember_production fuel=Wind; share of Ireland's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not capacity; imports are excluded. Republic of Ireland only, not Northern Ireland.",
+   "region": "IE",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 37.949,
+   "year": 2025
+  },
+  {
+   "basis": "derived:IE_cso_x_ember Estimated emissions from data-centre electricity use: metered use (CSO) multiplied by same-year Ember production life-cycle intensity.",
+   "convention_flags": [
+    "derived_estimate",
+    "facility_level",
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C2",
+   "notes": "Metered use already includes cooling. The calculation uses the Ember production factor without a separate grid-loss adjustment.",
+   "region": "IE",
+   "source_id": "ie_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MtCO₂e/yr",
+   "value": 0.545,
+   "year": 2015
+  },
+  {
+   "basis": "derived:IE_cso_x_ember Estimated emissions from data-centre electricity use: metered use (CSO) multiplied by same-year Ember production life-cycle intensity.",
+   "convention_flags": [
+    "derived_estimate",
+    "facility_level",
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C2",
+   "notes": "Metered use already includes cooling. The calculation uses the Ember production factor without a separate grid-loss adjustment.",
+   "region": "IE",
+   "source_id": "ie_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MtCO₂e/yr",
+   "value": 0.655,
+   "year": 2016
+  },
+  {
+   "basis": "derived:IE_cso_x_ember Estimated emissions from data-centre electricity use: metered use (CSO) multiplied by same-year Ember production life-cycle intensity.",
+   "convention_flags": [
+    "derived_estimate",
+    "facility_level",
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C2",
+   "notes": "Metered use already includes cooling. The calculation uses the Ember production factor without a separate grid-loss adjustment.",
+   "region": "IE",
+   "source_id": "ie_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MtCO₂e/yr",
+   "value": 0.711,
+   "year": 2017
+  },
+  {
+   "basis": "derived:IE_cso_x_ember Estimated emissions from data-centre electricity use: metered use (CSO) multiplied by same-year Ember production life-cycle intensity.",
+   "convention_flags": [
+    "derived_estimate",
+    "facility_level",
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C2",
+   "notes": "Metered use already includes cooling. The calculation uses the Ember production factor without a separate grid-loss adjustment.",
+   "region": "IE",
+   "source_id": "ie_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MtCO₂e/yr",
+   "value": 0.79,
+   "year": 2018
+  },
+  {
+   "basis": "derived:IE_cso_x_ember Estimated emissions from data-centre electricity use: metered use (CSO) multiplied by same-year Ember production life-cycle intensity.",
+   "convention_flags": [
+    "derived_estimate",
+    "facility_level",
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C2",
+   "notes": "Metered use already includes cooling. The calculation uses the Ember production factor without a separate grid-loss adjustment.",
+   "region": "IE",
+   "source_id": "ie_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MtCO₂e/yr",
+   "value": 0.776,
+   "year": 2019
+  },
+  {
+   "basis": "derived:IE_cso_x_ember Estimated emissions from data-centre electricity use: metered use (CSO) multiplied by same-year Ember production life-cycle intensity.",
+   "convention_flags": [
+    "derived_estimate",
+    "facility_level",
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C2",
+   "notes": "Metered use already includes cooling. The calculation uses the Ember production factor without a separate grid-loss adjustment.",
+   "region": "IE",
+   "source_id": "ie_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MtCO₂e/yr",
+   "value": 0.882,
+   "year": 2020
+  },
+  {
+   "basis": "derived:IE_cso_x_ember Estimated emissions from data-centre electricity use: metered use (CSO) multiplied by same-year Ember production life-cycle intensity.",
+   "convention_flags": [
+    "derived_estimate",
+    "facility_level",
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C2",
+   "notes": "Metered use already includes cooling. The calculation uses the Ember production factor without a separate grid-loss adjustment.",
+   "region": "IE",
+   "source_id": "ie_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MtCO₂e/yr",
+   "value": 1.412,
+   "year": 2021
+  },
+  {
+   "basis": "derived:IE_cso_x_ember Estimated emissions from data-centre electricity use: metered use (CSO) multiplied by same-year Ember production life-cycle intensity.",
+   "convention_flags": [
+    "derived_estimate",
+    "facility_level",
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C2",
+   "notes": "Metered use already includes cooling. The calculation uses the Ember production factor without a separate grid-loss adjustment.",
+   "region": "IE",
+   "source_id": "ie_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MtCO₂e/yr",
+   "value": 1.744,
+   "year": 2022
+  },
+  {
+   "basis": "derived:IE_cso_x_ember Estimated emissions from data-centre electricity use: metered use (CSO) multiplied by same-year Ember production life-cycle intensity.",
+   "convention_flags": [
+    "derived_estimate",
+    "facility_level",
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C2",
+   "notes": "Metered use already includes cooling. The calculation uses the Ember production factor without a separate grid-loss adjustment.",
+   "region": "IE",
+   "source_id": "ie_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MtCO₂e/yr",
+   "value": 1.79,
+   "year": 2023
+  },
+  {
+   "basis": "derived:IE_cso_x_ember Estimated emissions from data-centre electricity use: metered use (CSO) multiplied by same-year Ember production life-cycle intensity.",
+   "convention_flags": [
+    "derived_estimate",
+    "facility_level",
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_republic_only"
+   ],
+   "indicator_id": "C2",
+   "notes": "Metered use already includes cooling. The calculation uses the Ember production factor without a separate grid-loss adjustment.",
+   "region": "IE",
+   "source_id": "ie_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MtCO₂e/yr",
+   "value": 1.886,
+   "year": 2024
+  },
+  {
+   "basis": "climate_zone_4A:IE_pue_registry Typical energy efficiency (PUE) of a large modern data centre in Ireland's climate.",
+   "convention_flags": [],
+   "indicator_id": "D2",
+   "notes": "Mild, damp climate (zone 4A). Range 1.109271 to 1.222966; any PUE used elsewhere must stay inside it. The range comes from the cited study; the central 1.18 is not from it but from the RQ1 model baseline, and it falls inside the range.",
+   "region": "IE",
+   "source_id": "lei_masanet_2022_dataset",
+   "tier": 3,
+   "unc_high": 1.222966,
+   "unc_low": 1.109271,
+   "unit": "PUE band",
+   "value": 1.18,
+   "year": 2026
+  },
+  {
+   "basis": "aqueduct40_baseline_annual_bws:IE_dublin_province Water-stress level for Dublin (WRI Aqueduct).",
+   "convention_flags": [],
+   "indicator_id": "D3a",
+   "notes": "Shows how stressed local water sources are, not how much water data centres use; that cannot be estimated without facility water data.",
+   "region": "IE",
+   "source_id": "wri_aqueduct40_baseline",
+   "tier": 3,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "Aqueduct stress class",
+   "value": "Low - Medium (10-20%)",
+   "year": 2023
+  }
+ ],
+ "source_ids": [
+  "ember_yearly_global",
+  "ie_cru_2025236",
+  "ie_cru_21_124",
+  "ie_cso_mec02",
+  "ie_derived",
+  "ie_eirgrid_airaa_2026_2035",
+  "ie_eirgrid_airaa_2026_2035_workbook",
+  "ie_eirgrid_dc_constrained_2026_05",
+  "ie_loader_coded_absence",
+  "lei_masanet_2020",
+  "lei_masanet_2022",
+  "lei_masanet_2022_dataset",
+  "rq1_frozen_baseline_pue",
+  "uptime_gdcs_2025",
+  "uptime_gdcs_2025_keynote",
+  "uptime_gdcs_2025_regional_view",
+  "wri_aqueduct40_baseline"
+ ],
+ "warnings": []
+}

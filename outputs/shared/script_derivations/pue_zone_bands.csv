@@ -1,0 +1,31 @@
+climate_zone,dc_case,cooling_configuration,pue_5th,pue_95th,pue_midpoint
+1A,1,airside economizer + adiabatic cooling + (water-cooled chiller),1.168779,1.341610,1.255194
+1A,2,waterside economizer + (water-cooled chiller),1.106981,1.290445,1.198713
+2A,1,airside economizer + adiabatic cooling + (water-cooled chiller),1.167221,1.307072,1.237147
+2A,2,waterside economizer + (water-cooled chiller),1.098892,1.250156,1.174524
+2B,1,airside economizer + adiabatic cooling + (water-cooled chiller),1.125016,1.253373,1.189195
+2B,2,waterside economizer + (water-cooled chiller),1.083600,1.200921,1.142260
+3A,1,airside economizer + adiabatic cooling + (water-cooled chiller),1.131943,1.251084,1.191514
+3A,2,waterside economizer + (water-cooled chiller),1.086867,1.214854,1.150861
+3B,1,airside economizer + adiabatic cooling + (water-cooled chiller),1.108656,1.226676,1.167666
+3B,2,waterside economizer + (water-cooled chiller),1.079866,1.191699,1.135782
+3C,1,airside economizer + adiabatic cooling + (water-cooled chiller),1.090086,1.233754,1.161920
+3C,2,waterside economizer + (water-cooled chiller),1.074123,1.182618,1.128370
+4A,1,airside economizer + adiabatic cooling + (water-cooled chiller),1.109271,1.222966,1.166118
+4A,2,waterside economizer + (water-cooled chiller),1.084191,1.202450,1.143321
+4B,1,airside economizer + adiabatic cooling + (water-cooled chiller),1.095413,1.195759,1.145586
+4B,2,waterside economizer + (water-cooled chiller),1.079924,1.193304,1.136614
+4C,1,airside economizer + adiabatic cooling + (water-cooled chiller),1.086045,1.202081,1.144063
+4C,2,waterside economizer + (water-cooled chiller),1.074659,1.183492,1.129075
+5A,1,airside economizer + adiabatic cooling + (water-cooled chiller),1.099911,1.213025,1.156468
+5A,2,waterside economizer + (water-cooled chiller),1.082784,1.195883,1.139333
+5B,1,airside economizer + adiabatic cooling + (water-cooled chiller),1.088857,1.195039,1.141948
+5B,2,waterside economizer + (water-cooled chiller),1.079868,1.193522,1.136695
+6A,1,airside economizer + adiabatic cooling + (water-cooled chiller),1.104480,1.203328,1.153904
+6A,2,waterside economizer + (water-cooled chiller),1.081150,1.191825,1.136488
+6B,1,airside economizer + adiabatic cooling + (water-cooled chiller),1.083847,1.179072,1.131460
+6B,2,waterside economizer + (water-cooled chiller),1.077936,1.190104,1.134020
+7,1,airside economizer + adiabatic cooling + (water-cooled chiller),1.099403,1.199112,1.149257
+7,2,waterside economizer + (water-cooled chiller),1.077428,1.187361,1.132394
+8,1,airside economizer + adiabatic cooling + (water-cooled chiller),1.076795,1.174332,1.125563
+8,2,waterside economizer + (water-cooled chiller),1.074615,1.183742,1.129179

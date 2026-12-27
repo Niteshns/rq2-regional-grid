@@ -1,0 +1,757 @@
+{
+ "banner": "11/11 indicators from real data; gaps: none",
+ "gaps": [
+  "B1 system_peak: not computable. The denominator exists but is approximate ('ca. 25 000 MW', Statnett); the NUMERATOR does not exist at all. Elhub publishes hourly ENERGY by price area, not a DC coincident-peak POWER series"
+ ],
+ "records": [
+  {
+   "basis": "annual_energy:NO_mainland_metered Data-centre electricity use in Norway, measured by grid meters (Elhub), all five price areas.",
+   "convention_flags": [
+    "facility_level",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "A1",
+   "notes": "Measured, not estimated. NVE publishes a separate official estimate that differs because it covers a different set of sites; the two are kept apart and never averaged.",
+   "region": "NO",
+   "source_id": "no_elhub_dc_price_area",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 0.829309,
+   "year": 2022
+  },
+  {
+   "basis": "annual_energy:NO_mainland_metered Data-centre electricity use in Norway, measured by grid meters (Elhub), all five price areas.",
+   "convention_flags": [
+    "facility_level",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "A1",
+   "notes": "Measured, not estimated. NVE publishes a separate official estimate that differs because it covers a different set of sites; the two are kept apart and never averaged.",
+   "region": "NO",
+   "source_id": "no_elhub_dc_price_area",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 1.395967,
+   "year": 2023
+  },
+  {
+   "basis": "annual_energy:NO_mainland_metered Data-centre electricity use in Norway, measured by grid meters (Elhub), all five price areas.",
+   "convention_flags": [
+    "facility_level",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "A1",
+   "notes": "Measured, not estimated. NVE publishes a separate official estimate that differs because it covers a different set of sites; the two are kept apart and never averaged.",
+   "region": "NO",
+   "source_id": "no_elhub_dc_price_area",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 1.993359,
+   "year": 2024
+  },
+  {
+   "basis": "annual_energy:NO_mainland_metered Data-centre electricity use in Norway, measured by grid meters (Elhub), all five price areas.",
+   "convention_flags": [
+    "facility_level",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "A1",
+   "notes": "Measured, not estimated. NVE publishes a separate official estimate that differs because it covers a different set of sites; the two are kept apart and never averaged.",
+   "region": "NO",
+   "source_id": "no_elhub_dc_price_area",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 3.166903,
+   "year": 2025
+  },
+  {
+   "basis": "annual_energy:NO_official_estimate NVE's official estimate of data-centre electricity use in Norway, full year.",
+   "convention_flags": [
+    "facility_level",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "A1",
+   "notes": "Built from the same meter data as the Elhub series but over a different set of sites, so it is not separate evidence and is never averaged with it.",
+   "region": "NO",
+   "source_id": "no_nve_energibruk_2025",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 1.3,
+   "year": 2022
+  },
+  {
+   "basis": "annual_energy:NO_official_estimate NVE's official estimate of data-centre electricity use in Norway, full year.",
+   "convention_flags": [
+    "facility_level",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "A1",
+   "notes": "Built from the same meter data as the Elhub series but over a different set of sites, so it is not separate evidence and is never averaged with it.",
+   "region": "NO",
+   "source_id": "no_nve_energibruk_2025",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 1.5,
+   "year": 2023
+  },
+  {
+   "basis": "annual_energy:NO_official_estimate NVE's official estimate of data-centre electricity use in Norway, full year.",
+   "convention_flags": [
+    "facility_level",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "A1",
+   "notes": "Built from the same meter data as the Elhub series but over a different set of sites, so it is not separate evidence and is never averaged with it.",
+   "region": "NO",
+   "source_id": "no_nve_energibruk_2025",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 2.1,
+   "year": 2024
+  },
+  {
+   "basis": "industry_member_capacity:NO_ndi_members Installed electrical capacity of data centres reported by members of Norway's data-centre industry association (NDI).",
+   "convention_flags": [
+    "capacity_not_consumption",
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "A2",
+   "notes": "A minimum, not a total: only association members are counted, and Microsoft Azure and AWS do not disclose their capacity. Capacity, not electricity use.",
+   "region": "NO",
+   "source_id": "no_soa_r33_2024",
+   "tier": 3,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "GW",
+   "value": 0.5,
+   "year": 2024
+  },
+  {
+   "basis": "projection_base:NO_la25_basis NVE long-term forecast (LA25) of Norway's data-centre electricity use, starting year.",
+   "convention_flags": [
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "A3",
+   "notes": "One point on NVE's forecast path, not a range. A higher estimate implied by the grid connection queue is not used, because its inputs are approximate.",
+   "region": "NO",
+   "source_id": "no_nve_la25",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 2.0,
+   "year": 2023
+  },
+  {
+   "basis": "projection_point:NO_la25_basis NVE long-term forecast (LA25, base case) of Norway's data-centre electricity use.",
+   "convention_flags": [
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "A3",
+   "notes": "One point on NVE's forecast path, not a range. A higher estimate implied by the grid connection queue is not used, because its inputs are approximate.",
+   "region": "NO",
+   "source_id": "no_nve_la25",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 6.0,
+   "year": 2030
+  },
+  {
+   "basis": "projection_point:NO_la25_basis NVE long-term forecast (LA25, base case) of Norway's data-centre electricity use.",
+   "convention_flags": [
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "A3",
+   "notes": "One point on NVE's forecast path, not a range. A higher estimate implied by the grid connection queue is not used, because its inputs are approximate.",
+   "region": "NO",
+   "source_id": "no_nve_la25",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 8.0,
+   "year": 2035
+  },
+  {
+   "basis": "projection_point:NO_la25_basis NVE long-term forecast (LA25, base case) of Norway's data-centre electricity use.",
+   "convention_flags": [
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "A3",
+   "notes": "One point on NVE's forecast path, not a range. A higher estimate implied by the grid connection queue is not used, because its inputs are approximate.",
+   "region": "NO",
+   "source_id": "no_nve_la25",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 10.0,
+   "year": 2040
+  },
+  {
+   "basis": "projection_point:NO_la25_basis NVE long-term forecast (LA25, base case) of Norway's data-centre electricity use.",
+   "convention_flags": [
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "A3",
+   "notes": "One point on NVE's forecast path, not a range. A higher estimate implied by the grid connection queue is not used, because its inputs are approximate.",
+   "region": "NO",
+   "source_id": "no_nve_la25",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 13.0,
+   "year": 2050
+  },
+  {
+   "basis": "annual_energy:NO_mainland_metered Data centres' share of Norway's national net electricity consumption.",
+   "convention_flags": [
+    "facility_level",
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "B1",
+   "notes": "A share of annual electricity use, not of peak demand, so do not compare it with another region's peak-demand share.",
+   "region": "NO",
+   "source_id": "no_derived",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 0.6659,
+   "year": 2022
+  },
+  {
+   "basis": "annual_energy:NO_mainland_metered Data centres' share of Norway's national net electricity consumption.",
+   "convention_flags": [
+    "facility_level",
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "B1",
+   "notes": "A share of annual electricity use, not of peak demand, so do not compare it with another region's peak-demand share.",
+   "region": "NO",
+   "source_id": "no_derived",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 1.1036,
+   "year": 2023
+  },
+  {
+   "basis": "annual_energy:NO_mainland_metered Data centres' share of Norway's national net electricity consumption.",
+   "convention_flags": [
+    "facility_level",
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "B1",
+   "notes": "A share of annual electricity use, not of peak demand, so do not compare it with another region's peak-demand share.",
+   "region": "NO",
+   "source_id": "no_derived",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 1.5414,
+   "year": 2024
+  },
+  {
+   "basis": "annual_energy:NO_mainland_metered Data centres' share of Norway's national net electricity consumption.",
+   "convention_flags": [
+    "facility_level",
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "B1",
+   "notes": "A share of annual electricity use, not of peak demand, so do not compare it with another region's peak-demand share.",
+   "region": "NO",
+   "source_id": "no_derived",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 2.4337,
+   "year": 2025
+  },
+  {
+   "basis": "system_peak:NO_statnett_system",
+   "convention_flags": [
+    "capacity_not_consumption",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "B1",
+   "notes": "reason: no source publishes data centres' electricity demand at the moment of Norway's system peak, and deriving it from hourly energy data would be an assumption. Use the annual-energy share instead.",
+   "region": "NO",
+   "source_id": "no_loader_coded_absence",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": "not_separately_measurable",
+   "year": 2024
+  },
+  {
+   "basis": "spatial_share:NO_price_area Share of Norway's metered data-centre electricity use in the price area with the most, NO3.",
+   "convention_flags": [
+    "facility_level",
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "B2",
+   "notes": "Shares of the five price areas this year: NO1 12.69%, NO2 22.88%, NO3 45.85%, NO4 13.23%, NO5 5.34%. Price areas are grid zones, not administrative regions.",
+   "region": "NO",
+   "source_id": "no_derived",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 45.8528,
+   "year": 2022
+  },
+  {
+   "basis": "spatial_share:NO_price_area Share of Norway's metered data-centre electricity use in the price area with the most, NO4.",
+   "convention_flags": [
+    "facility_level",
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "B2",
+   "notes": "Shares of the five price areas this year: NO1 9.85%, NO2 7.04%, NO3 37.94%, NO4 40.93%, NO5 4.23%. Price areas are grid zones, not administrative regions.",
+   "region": "NO",
+   "source_id": "no_derived",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 40.9348,
+   "year": 2023
+  },
+  {
+   "basis": "spatial_share:NO_price_area Share of Norway's metered data-centre electricity use in the price area with the most, NO3.",
+   "convention_flags": [
+    "facility_level",
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "B2",
+   "notes": "Shares of the five price areas this year: NO1 17.89%, NO2 7.92%, NO3 41.22%, NO4 31.41%, NO5 1.56%. Price areas are grid zones, not administrative regions.",
+   "region": "NO",
+   "source_id": "no_derived",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 41.2177,
+   "year": 2024
+  },
+  {
+   "basis": "spatial_share:NO_price_area Share of Norway's metered data-centre electricity use in the price area with the most, NO3.",
+   "convention_flags": [
+    "facility_level",
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "B2",
+   "notes": "Shares of the five price areas this year: NO1 26.82%, NO2 7.28%, NO3 42.55%, NO4 22.50%, NO5 0.85%. Price areas are grid zones, not administrative regions.",
+   "region": "NO",
+   "source_id": "no_derived",
+   "tier": 1,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 42.5487,
+   "year": 2025
+  },
+  {
+   "basis": "reserved_capacity:NO_statnett_transmission Capacity reserved for new users on Norway's transmission grid, end of 2024.",
+   "convention_flags": [
+    "capacity_not_consumption",
+    "documentary",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "B3",
+   "notes": "Reserved is not built. Covers all new large users, not only data centres. Approximate data-centre-only and queue figures exist but are not used.",
+   "region": "NO",
+   "source_id": "no_statnett_tariff_horing_2025",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "GW",
+   "value": 7.9,
+   "year": 2024
+  },
+  {
+   "basis": "annual_carbon_intensity:NO_ember_production Average carbon intensity of electricity generated in Norway (Ember production life-cycle CO₂e).",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "C1",
+   "notes": "Based on where electricity is generated; imports and exports are not traced. Not calculated from the generation mix.",
+   "region": "NO",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 29.604,
+   "year": 2022
+  },
+  {
+   "basis": "annual_carbon_intensity:NO_ember_production Average carbon intensity of electricity generated in Norway (Ember production life-cycle CO₂e).",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "C1",
+   "notes": "Based on where electricity is generated; imports and exports are not traced. Not calculated from the generation mix.",
+   "region": "NO",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 30.45,
+   "year": 2023
+  },
+  {
+   "basis": "annual_carbon_intensity:NO_ember_production Average carbon intensity of electricity generated in Norway (Ember production life-cycle CO₂e).",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "C1",
+   "notes": "Based on where electricity is generated; imports and exports are not traced. Not calculated from the generation mix.",
+   "region": "NO",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 29.648,
+   "year": 2024
+  },
+  {
+   "basis": "annual_carbon_intensity:NO_ember_production Average carbon intensity of electricity generated in Norway (Ember production life-cycle CO₂e).",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "C1",
+   "notes": "Based on where electricity is generated; imports and exports are not traced. Not calculated from the generation mix.",
+   "region": "NO",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 28.059,
+   "year": 2025
+  },
+  {
+   "basis": "derived:NO_elhub_x_ember Estimated emissions from data-centre electricity use: metered use (Elhub) multiplied by grid carbon intensity (Ember production life-cycle CO₂e), same year.",
+   "convention_flags": [
+    "facility_level",
+    "attributional",
+    "annual_carbon_intensity",
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "C2",
+   "notes": "Uses the metered Elhub series, not the NVE estimate. Metered use already includes cooling. The calculation uses the Ember production factor without a separate grid-loss adjustment.",
+   "region": "NO",
+   "source_id": "no_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MtCO₂e/yr",
+   "value": 0.024551,
+   "year": 2022
+  },
+  {
+   "basis": "derived:NO_elhub_x_ember Estimated emissions from data-centre electricity use: metered use (Elhub) multiplied by grid carbon intensity (Ember production life-cycle CO₂e), same year.",
+   "convention_flags": [
+    "facility_level",
+    "attributional",
+    "annual_carbon_intensity",
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "C2",
+   "notes": "Uses the metered Elhub series, not the NVE estimate. Metered use already includes cooling. The calculation uses the Ember production factor without a separate grid-loss adjustment.",
+   "region": "NO",
+   "source_id": "no_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MtCO₂e/yr",
+   "value": 0.042507,
+   "year": 2023
+  },
+  {
+   "basis": "derived:NO_elhub_x_ember Estimated emissions from data-centre electricity use: metered use (Elhub) multiplied by grid carbon intensity (Ember production life-cycle CO₂e), same year.",
+   "convention_flags": [
+    "facility_level",
+    "attributional",
+    "annual_carbon_intensity",
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "C2",
+   "notes": "Uses the metered Elhub series, not the NVE estimate. Metered use already includes cooling. The calculation uses the Ember production factor without a separate grid-loss adjustment.",
+   "region": "NO",
+   "source_id": "no_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MtCO₂e/yr",
+   "value": 0.059099,
+   "year": 2024
+  },
+  {
+   "basis": "derived:NO_elhub_x_ember Estimated emissions from data-centre electricity use: metered use (Elhub) multiplied by grid carbon intensity (Ember production life-cycle CO₂e), same year.",
+   "convention_flags": [
+    "facility_level",
+    "attributional",
+    "annual_carbon_intensity",
+    "derived_estimate",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "C2",
+   "notes": "Uses the metered Elhub series, not the NVE estimate. Metered use already includes cooling. The calculation uses the Ember production factor without a separate grid-loss adjustment.",
+   "region": "NO",
+   "source_id": "no_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MtCO₂e/yr",
+   "value": 0.08886,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:NO_ember_production fuel=Bioenergy; share of Norway's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not of power-plant capacity.",
+   "region": "NO",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 0.149,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:NO_ember_production fuel=Coal; share of Norway's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not of power-plant capacity.",
+   "region": "NO",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 0.0,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:NO_ember_production fuel=Gas; share of Norway's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not of power-plant capacity.",
+   "region": "NO",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 0.56,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:NO_ember_production fuel=Hydro; share of Norway's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not of power-plant capacity.",
+   "region": "NO",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 90.015,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:NO_ember_production fuel=Nuclear; share of Norway's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not of power-plant capacity.",
+   "region": "NO",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 0.0,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:NO_ember_production fuel=Other fossil; share of Norway's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not of power-plant capacity.",
+   "region": "NO",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 0.441,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:NO_ember_production fuel=Other renewables; share of Norway's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not of power-plant capacity.",
+   "region": "NO",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 0.062,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:NO_ember_production fuel=Solar; share of Norway's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not of power-plant capacity.",
+   "region": "NO",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 0.33,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:NO_ember_production fuel=Wind; share of Norway's electricity generation by source (Ember).",
+   "convention_flags": [
+    "attributional",
+    "boundary_no_mainland"
+   ],
+   "indicator_id": "D1",
+   "notes": "Share of electricity generated, not of power-plant capacity.",
+   "region": "NO",
+   "source_id": "ember_yearly_global",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 8.443,
+   "year": 2025
+  },
+  {
+   "basis": "climate_zone_6A_7_8:NO_load_weighted Typical energy efficiency (PUE) of a large modern data centre in Norway's climate.",
+   "convention_flags": [],
+   "indicator_id": "D2",
+   "notes": "Cold climate allows free cooling almost all year, so efficiency is among the best in the panel. Climate zones follow where data centres use power (mostly NO3 and NO4), not the capital. Range 1.076795 to 1.203328; any PUE used elsewhere must stay inside it.",
+   "region": "NO",
+   "source_id": "lei_masanet_2022_dataset",
+   "tier": 3,
+   "unc_high": 1.203328,
+   "unc_low": 1.076795,
+   "unit": "PUE band",
+   "value": 1.140062,
+   "year": 2022
+  },
+  {
+   "basis": "aqueduct40_baseline_annual_bws:NO_province Most common water-stress level across Norway's provinces (WRI Aqueduct).",
+   "convention_flags": [],
+   "indicator_id": "D3a",
+   "notes": "Shows how stressed local water sources are, not how much water data centres use; no data-centre water use is estimated.",
+   "region": "NO",
+   "source_id": "wri_aqueduct40_baseline",
+   "tier": 3,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "Aqueduct stress class",
+   "value": "Low (<10%)",
+   "year": 2023
+  }
+ ],
+ "source_ids": [
+  "no_derived",
+  "no_elhub_dc_price_area",
+  "no_loader_coded_absence",
+  "no_nve_energibruk_2025",
+  "no_nve_la25",
+  "no_nve_status_kraftsystem_2026",
+  "no_regjeringen_datasenterstrategi_2025",
+  "no_soa_r33_2024",
+  "no_ssb_08307",
+  "no_statnett_kraftmarkedsaret_2024",
+  "no_statnett_omradeplan_oslo_2024",
+  "no_statnett_tariff_horing_2025"
+ ],
+ "warnings": []
+}

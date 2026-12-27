@@ -1,0 +1,5 @@
+# CPython 3.12.13, the same interpreter and library versions as rq1 and rq3.
+pandas==3.0.3
+numpy==2.4.6         # needed by pandas, not imported
+openpyxl==3.1.5      # fuel check and tests only
+pytest==9.1.1        # tests/ only

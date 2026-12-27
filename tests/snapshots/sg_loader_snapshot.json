@@ -1,0 +1,431 @@
+{
+ "banner": "10/11 indicators from real data; gaps: B2 - details: B2 placeholder: SG spatial concentration within one system: no row in sg_gated_values.csv",
+ "gaps": [
+  "B2 placeholder: SG spatial concentration within one system: no row in sg_gated_values.csv"
+ ],
+ "records": [
+  {
+   "basis": "annual_energy:SG_mci_mddi_pq_dc_electricity_consumption Singapore data-centre electricity use in 2020, from a government reply in Parliament (July 2021). An official estimate, published together with the 7% share, so the two are not separate evidence.",
+   "convention_flags": [
+    "facility_level",
+    "documentary",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "A1",
+   "notes": "Official annual estimate. Facility-level use, so cooling is already included and no PUE is applied.",
+   "region": "SG",
+   "source_id": "sg_mddi_dc_electricity_2021",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 3.4,
+   "year": 2020
+  },
+  {
+   "basis": "annual_energy:SG_mci_mddi_pq_dc_electricity_consumption Singapore data centre electricity use in 2024, approximately 6.5 TWh.",
+   "convention_flags": [
+    "facility_level",
+    "documentary",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "A1",
+   "notes": "Official annual estimate. Facility-level use, so cooling is already included and no PUE is applied.",
+   "region": "SG",
+   "source_id": "sg_mddi_digital_infrastructure_2026",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 6.5,
+   "year": 2024
+  },
+  {
+   "basis": "maximum_it_capacity:SG_mddi_maximum_it Maximum IT load including provisional awards.",
+   "convention_flags": [
+    "capacity_not_consumption",
+    "documentary",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "A2",
+   "notes": "Maximum IT load. Includes the 200 MW in B3, so it cannot establish in-service capacity.",
+   "region": "SG",
+   "source_id": "sg_mddi_digital_infrastructure_2026",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "GW",
+   "value": 1.6,
+   "year": 2026
+  },
+  {
+   "basis": "projection_point:SG_ACE_2026_reference Singapore data centre electricity consumption, all cases.",
+   "convention_flags": [
+    "documentary",
+    "facility_level",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "A3",
+   "notes": "ACE assumes full delivery through 2030. The 2035 low and high cases are scenarios, not confidence limits.",
+   "region": "SG",
+   "source_id": "sg_ace_data_centres_2026",
+   "tier": 3,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 18.0,
+   "year": 2030
+  },
+  {
+   "basis": "projection_point:SG_ACE_2026_reference Singapore data centre electricity consumption, reference case.",
+   "convention_flags": [
+    "documentary",
+    "facility_level",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "A3",
+   "notes": "ACE assumes full delivery through 2030. The 2035 low and high cases are scenarios, not confidence limits.",
+   "region": "SG",
+   "source_id": "sg_ace_data_centres_2026",
+   "tier": 3,
+   "unc_high": 29.0,
+   "unc_low": 20.0,
+   "unit": "TWh",
+   "value": 22.0,
+   "year": 2035
+  },
+  {
+   "basis": "annual_energy:SG_mci_mddi_pq_dc_share_of_electricity_consumption Data centres' share of Singapore's annual electricity use in 2020 (about 7%), as published by the government with the 2020 consumption figure. Not recalculated with newer totals, and not a share of peak demand.",
+   "convention_flags": [
+    "facility_level",
+    "documentary",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "B1",
+   "notes": "Based on 3.40 TWh in 2020. The peak-demand share is recorded separately as unavailable.",
+   "region": "SG",
+   "source_id": "sg_mddi_dc_electricity_2021",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 7.0,
+   "year": 2020
+  },
+  {
+   "basis": "system_peak:SG_data_centres Data centres' share of Singapore's peak electricity demand.",
+   "convention_flags": [
+    "facility_level",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "B1",
+   "notes": "reason: Singapore's system peak is known (8,045 MW in 2024), but no figure exists for data centres' demand at that moment, and estimating one would mean inventing a load factor.",
+   "region": "SG",
+   "source_id": "sg_loader_coded_absence",
+   "tier": 3,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": "no_official_series",
+   "year": 2026
+  },
+  {
+   "basis": "spatial_concentration:SG_single_control_area_indicator_undefined",
+   "convention_flags": [
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "B2",
+   "notes": "reason: Singapore is a single grid zone with one wholesale price, so the share in the top zone would be 100% by definition. The question does not apply here; this is a limit of the indicator, not missing data.",
+   "region": "SG",
+   "source_id": "sg_loader_coded_absence",
+   "tier": 3,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": "not_applicable",
+   "year": 2026
+  },
+  {
+   "basis": "queued_contracted_requested_capacity:SG_dc_cfa2_provisionally_allocated 200 MW of data-centre capacity provisionally awarded to four operators in Singapore's second allocation round (DC-CFA2), 2026. Singapore allocates capacity through these rounds instead of a connection queue. Not built yet, so never add it to current capacity.",
+   "convention_flags": [
+    "capacity_not_consumption",
+    "documentary",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "B3",
+   "notes": "An allocation result, not a connection queue: Singapore does not run one. Provisional and not built. The earlier 'at least 200 MW' offer is the same capacity, so never add the two, and never add this to current capacity (A2). EDB/IMDA, 21 August 2026, four operators.",
+   "region": "SG",
+   "source_id": "sg_edb_imda_dc_cfa2_2026",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "GW",
+   "value": 0.2,
+   "year": 2026
+  },
+  {
+   "basis": "annual_carbon_intensity:SG_ema_grid_emission_factor_net_generation Singapore's official grid emission factor: average CO2 released per unit of electricity generated (EMA). Counts carbon dioxide from burning fuel only; other regions use different sources, so comparisons must say so.",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "C1",
+   "notes": "SES 2025 annual CO₂ per net kWh generated by grid-connected units. Separate methane series excluded.",
+   "region": "SG",
+   "source_id": "sg_ema_ses_2025",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂/kWh",
+   "value": 407.0,
+   "year": 2020
+  },
+  {
+   "basis": "annual_carbon_intensity:SG_ema_grid_emission_factor_net_generation Singapore's official grid emission factor: average CO2 released per unit of electricity generated (EMA). Counts carbon dioxide from burning fuel only; other regions use different sources, so comparisons must say so.",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "C1",
+   "notes": "SES 2025 annual CO₂ per net kWh generated by grid-connected units. Separate methane series excluded.",
+   "region": "SG",
+   "source_id": "sg_ema_ses_2025",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂/kWh",
+   "value": 409.0,
+   "year": 2021
+  },
+  {
+   "basis": "annual_carbon_intensity:SG_ema_grid_emission_factor_net_generation Singapore's official grid emission factor: average CO2 released per unit of electricity generated (EMA). Counts carbon dioxide from burning fuel only; other regions use different sources, so comparisons must say so.",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "C1",
+   "notes": "SES 2025 annual CO₂ per net kWh generated by grid-connected units. Separate methane series excluded.",
+   "region": "SG",
+   "source_id": "sg_ema_ses_2025",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂/kWh",
+   "value": 417.0,
+   "year": 2022
+  },
+  {
+   "basis": "annual_carbon_intensity:SG_ema_grid_emission_factor_net_generation Singapore's official grid emission factor: average CO2 released per unit of electricity generated (EMA). Counts carbon dioxide from burning fuel only; other regions use different sources, so comparisons must say so.",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "C1",
+   "notes": "SES 2025 annual CO₂ per net kWh generated by grid-connected units. Separate methane series excluded.",
+   "region": "SG",
+   "source_id": "sg_ema_ses_2025",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂/kWh",
+   "value": 412.0,
+   "year": 2023
+  },
+  {
+   "basis": "annual_carbon_intensity:SG_ema_grid_emission_factor_net_generation Singapore's official grid emission factor: average CO2 released per unit of electricity generated (EMA). Counts carbon dioxide from burning fuel only; other regions use different sources, so comparisons must say so.",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "C1",
+   "notes": "SES 2025 annual CO₂ per net kWh generated by grid-connected units. Separate methane series excluded.",
+   "region": "SG",
+   "source_id": "sg_ema_ses_2025",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂/kWh",
+   "value": 402.0,
+   "year": 2024
+  },
+  {
+   "basis": "derived:SG_MDDI_A1_x_EMA_GEF sg_mddi_dc_electricity_2021 × sg_ema_ses_2025, CY2020 net-generation CO₂.",
+   "convention_flags": [
+    "derived_estimate",
+    "facility_level",
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "C2",
+   "notes": "3.4 TWh × 407 gCO₂/kWh / 1000. Annual facility use includes cooling. SES 2025 average factor, approximate attribution.",
+   "region": "SG",
+   "source_id": "sg_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MtCO₂/yr",
+   "value": 1.3838,
+   "year": 2020
+  },
+  {
+   "basis": "derived:SG_MDDI_A1_x_EMA_GEF sg_mddi_digital_infrastructure_2026 × sg_ema_ses_2025, CY2024 net-generation CO₂.",
+   "convention_flags": [
+    "derived_estimate",
+    "facility_level",
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "C2",
+   "notes": "6.5 TWh × 402 gCO₂/kWh / 1000. Annual facility use includes cooling. SES 2025 average factor, approximate attribution.",
+   "region": "SG",
+   "source_id": "sg_derived",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MtCO₂/yr",
+   "value": 2.613,
+   "year": 2024
+  },
+  {
+   "basis": "annual_generation_share:SG_ses2025_output_method fuel=Petroleum Products; share of Singapore's electricity generation by fuel, 2024 (EMA). 'Others' covers waste, biomass and imports, so it is not a renewables share.",
+   "convention_flags": [
+    "attributional",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "D1",
+   "notes": "EMA figure for Petroleum Products, 2024. The five shares sum to 100%. 'Others' includes imports, so it cannot be added to solar to get a low-carbon share. Its 2.7% cannot be allocated across the common fuels.",
+   "region": "SG",
+   "source_id": "sg_ema_ses_2025",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 0.4,
+   "year": 2024
+  },
+  {
+   "basis": "annual_generation_share:SG_ses2025_output_method fuel=Natural Gas; share of Singapore's electricity generation by fuel, 2024 (EMA). 'Others' covers waste, biomass and imports, so it is not a renewables share.",
+   "convention_flags": [
+    "attributional",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "D1",
+   "notes": "EMA figure for Natural Gas, 2024. The five shares sum to 100%. 'Others' includes imports, so it cannot be added to solar to get a low-carbon share. Its 2.7% cannot be allocated across the common fuels.",
+   "region": "SG",
+   "source_id": "sg_ema_ses_2025",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 94.0,
+   "year": 2024
+  },
+  {
+   "basis": "annual_generation_share:SG_ses2025_output_method fuel=Coal; share of Singapore's electricity generation by fuel, 2024 (EMA). 'Others' covers waste, biomass and imports, so it is not a renewables share.",
+   "convention_flags": [
+    "attributional",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "D1",
+   "notes": "EMA figure for Coal, 2024. The five shares sum to 100%. 'Others' includes imports, so it cannot be added to solar to get a low-carbon share. Its 2.7% cannot be allocated across the common fuels.",
+   "region": "SG",
+   "source_id": "sg_ema_ses_2025",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 0.8,
+   "year": 2024
+  },
+  {
+   "basis": "annual_generation_share:SG_ses2025_output_method fuel=Solar PV; share of Singapore's electricity generation by fuel, 2024 (EMA). 'Others' covers waste, biomass and imports, so it is not a renewables share.",
+   "convention_flags": [
+    "attributional",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "D1",
+   "notes": "EMA figure for Solar PV, 2024. The five shares sum to 100%. 'Others' includes imports, so it cannot be added to solar to get a low-carbon share. Its 2.7% cannot be allocated across the common fuels.",
+   "region": "SG",
+   "source_id": "sg_ema_ses_2025",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 2.1,
+   "year": 2024
+  },
+  {
+   "basis": "annual_generation_share:SG_ses2025_output_method fuel=Others; share of Singapore's electricity generation by fuel, 2024 (EMA). 'Others' covers waste, biomass and imports, so it is not a renewables share.",
+   "convention_flags": [
+    "attributional",
+    "boundary_sg_single_area"
+   ],
+   "indicator_id": "D1",
+   "notes": "EMA figure for Others, 2024. The five shares sum to 100%. 'Others' includes imports, so it cannot be added to solar to get a low-carbon share. Its 2.7% cannot be allocated across the common fuels.",
+   "region": "SG",
+   "source_id": "sg_ema_ses_2025",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 2.7,
+   "year": 2024
+  },
+  {
+   "basis": "climate_zone_1A:SG_national Typical energy efficiency (PUE) of a large modern data centre in Singapore's tropical climate.",
+   "convention_flags": [],
+   "indicator_id": "D2",
+   "notes": "Hot and humid all year, so there is almost no free cooling and efficiency is the weakest in the panel. Range 1.168779 to 1.34161; any PUE used elsewhere must stay inside it. The old 1.42 figure is retired.",
+   "region": "SG",
+   "source_id": "lei_masanet_2022_dataset",
+   "tier": 3,
+   "unc_high": 1.34161,
+   "unc_low": 1.168779,
+   "unit": "PUE band",
+   "value": 1.255194,
+   "year": 2022
+  },
+  {
+   "basis": "aqueduct40_baseline_annual_bws:SG_single_catchment Water-stress level for Singapore's single river catchment (WRI Aqueduct, catchment 444055).",
+   "convention_flags": [],
+   "indicator_id": "D3a",
+   "notes": "Local water use is 4.3% of local supply. Singapore relies mostly on imported, desalinated and recycled water, which this score does not capture, so low stress does not mean cooling water is plentiful. Singapore's cooling burden shows up in electricity use (D2) instead.",
+   "region": "SG",
+   "source_id": "wri_aqueduct40_baseline",
+   "tier": 3,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "Aqueduct stress class",
+   "value": "Low (<10%)",
+   "year": 2023
+  }
+ ],
+ "source_ids": [
+  "sg_ace_data_centres_2026",
+  "sg_derived",
+  "sg_edb_imda_dc_cfa2_2025",
+  "sg_edb_imda_dc_cfa2_2026",
+  "sg_ema_edso_2025",
+  "sg_ema_energy_2050_committee",
+  "sg_ema_grid_emission_factor_csv",
+  "sg_ema_replanting_determination_2026",
+  "sg_ema_semo_2020",
+  "sg_ema_semo_2021",
+  "sg_ema_ses_2025",
+  "sg_imda_green_dc_roadmap_2024",
+  "sg_loader_coded_absence",
+  "sg_mddi_dc_capacity_2026",
+  "sg_mddi_dc_electricity_2021",
+  "sg_mddi_digital_infrastructure_2026",
+  "sg_nea_carbon_intensity_csv",
+  "sg_singstat_generation_consumption"
+ ],
+ "warnings": []
+}

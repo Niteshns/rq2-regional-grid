@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the thesis below."
+title: "rq2-regional-grid: traceable regional indicators for data centres and the grid"
+type: software
+authors:
+  - family-names: Shahatoe
+    given-names: Nitesh
+license: MIT
+preferred-citation:
+  type: thesis
+  title: "AI factories impact on the grid"
+  authors:
+    - family-names: Shahatoe
+      given-names: Nitesh
+  thesis-type: "MSc thesis, Software Engineering"
+  institution:
+    name: "University of Amsterdam"
+  year: 2026

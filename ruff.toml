@@ -1,0 +1,12 @@
+# Shared code style of the three thesis repositories (identical file in each).
+line-length = 100
+target-version = "py312"
+# Copied, generated and shelved files are not reformatted.
+extend-exclude = ["inputs", "outputs", "frontend"]
+
+[lint]
+# pycodestyle (E, W), pyflakes (F) and import order (I).
+select = ["E", "F", "W", "I"]
+# Line length is applied by the formatter. Lines it cannot split, such as long
+# strings that quote a source, are left as they are.
+ignore = ["E501"]

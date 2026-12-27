@@ -1,0 +1,755 @@
+{
+ "banner": "11/11 indicators from real data; gaps: none - placeholder details: B1 placeholder: AU-NEM data-centre share of NEM coincident maximum demand: no row in au_nem_gated_values.csv",
+ "gaps": [
+  "B1 placeholder: AU-NEM data-centre share of NEM coincident maximum demand: no row in au_nem_gated_values.csv"
+ ],
+ "records": [
+  {
+   "basis": "annual_energy:AU_NEM_data_centres_oea_metered_history NEM facility use, July 2024 to June 2025. National 3.9 TWh × 98% = 3.822 TWh, reported as 3.8 TWh to two significant figures.",
+   "convention_flags": [
+    "facility_level",
+    "derived_estimate",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "A1",
+   "notes": "Conditional on rounding to 0.1 TWh and one percentage point, the input product spans 3.75375–3.89075 TWh. B1 is reported by the same study. No denominator is inferred.",
+   "region": "AU",
+   "source_id": "au_nem_oxford_economics_dc_energy",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh/yr",
+   "value": 3.8,
+   "year": 2025
+  },
+  {
+   "basis": "rated_capacity_floor:AU_NEM_data_centres_nsw_vic Estimated two-state rating from average demand of 655 MW in NSW and Victoria using three paired assumptions. The midpoint describes these states only.",
+   "convention_flags": [
+    "derived_estimate",
+    "capacity_not_consumption",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "A2",
+   "notes": "The 1.37 GW midpoint comes from three paired load factors and mature realisations. It establishes neither measured contracts nor a NEM minimum.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_qed_q2_2026_report",
+   "tier": 3,
+   "unc_high": 1.46,
+   "unc_low": 1.28,
+   "unit": "GW",
+   "value": 1.37,
+   "year": 2026
+  },
+  {
+   "basis": "projection_point:AU_NEM_isp2026_slower_growth AEMO forecast of data-centre electricity use on Australia's eastern grid (NEM) for financial year 2029-30, 'Slower Growth' scenario (2026 ISP), summed from AEMO's five regional forecasts. A forecast, not a measurement, and based on Oxford Economics projections.",
+   "convention_flags": [
+    "documentary",
+    "derived_estimate",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "A3",
+   "notes": "One point on one AEMO scenario, not an average of scenarios. The five-region sum was checked against AEMO's published eastern-grid total.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_iasr_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 8.2134380348,
+   "year": 2030
+  },
+  {
+   "basis": "projection_point:AU_NEM_isp2026_slower_growth AEMO forecast of data-centre electricity use on Australia's eastern grid (NEM) for financial year 2034-35, 'Slower Growth' scenario (2026 ISP), summed from AEMO's five regional forecasts. A forecast, not a measurement, and based on Oxford Economics projections.",
+   "convention_flags": [
+    "documentary",
+    "derived_estimate",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "A3",
+   "notes": "One point on one AEMO scenario, not an average of scenarios. The five-region sum was checked against AEMO's published eastern-grid total.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_iasr_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 11.7899116448,
+   "year": 2035
+  },
+  {
+   "basis": "projection_point:AU_NEM_isp2026_slower_growth AEMO forecast of data-centre electricity use on Australia's eastern grid (NEM) for financial year 2039-40, 'Slower Growth' scenario (2026 ISP), summed from AEMO's five regional forecasts. A forecast, not a measurement, and based on Oxford Economics projections.",
+   "convention_flags": [
+    "documentary",
+    "derived_estimate",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "A3",
+   "notes": "One point on one AEMO scenario, not an average of scenarios. The five-region sum was checked against AEMO's published eastern-grid total.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_iasr_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 14.6306816048,
+   "year": 2040
+  },
+  {
+   "basis": "projection_point:AU_NEM_isp2026_slower_growth AEMO forecast of data-centre electricity use on Australia's eastern grid (NEM) for financial year 2049-50, 'Slower Growth' scenario (2026 ISP), summed from AEMO's five regional forecasts. A forecast, not a measurement, and based on Oxford Economics projections.",
+   "convention_flags": [
+    "documentary",
+    "derived_estimate",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "A3",
+   "notes": "One point on one AEMO scenario, not an average of scenarios. The five-region sum was checked against AEMO's published eastern-grid total.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_iasr_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 18.3330546348,
+   "year": 2050
+  },
+  {
+   "basis": "projection_point:AU_NEM_isp2026_step_change AEMO forecast of data-centre electricity use on Australia's eastern grid (NEM) for financial year 2029-30, central 'Step Change' scenario (2026 ISP). A forecast, not a measurement, and based on Oxford Economics projections.",
+   "convention_flags": [
+    "documentary",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "A3",
+   "notes": "One point on AEMO's central scenario, not an average of scenarios.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_chart_data",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 11.789979549999998,
+   "year": 2030
+  },
+  {
+   "basis": "projection_point:AU_NEM_isp2026_step_change AEMO forecast of data-centre electricity use on Australia's eastern grid (NEM) for financial year 2034-35, central 'Step Change' scenario (2026 ISP). A forecast, not a measurement, and based on Oxford Economics projections.",
+   "convention_flags": [
+    "documentary",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "A3",
+   "notes": "One point on AEMO's central scenario, not an average of scenarios.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_chart_data",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 21.4200720387,
+   "year": 2035
+  },
+  {
+   "basis": "projection_point:AU_NEM_isp2026_step_change AEMO forecast of data-centre electricity use on Australia's eastern grid (NEM) for financial year 2039-40, central 'Step Change' scenario (2026 ISP). A forecast, not a measurement, and based on Oxford Economics projections.",
+   "convention_flags": [
+    "documentary",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "A3",
+   "notes": "One point on AEMO's central scenario, not an average of scenarios.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_chart_data",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 27.745735638600003,
+   "year": 2040
+  },
+  {
+   "basis": "projection_point:AU_NEM_isp2026_step_change AEMO forecast of data-centre electricity use on Australia's eastern grid (NEM) for financial year 2049-50, central 'Step Change' scenario (2026 ISP). A forecast, not a measurement, and based on Oxford Economics projections.",
+   "convention_flags": [
+    "documentary",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "A3",
+   "notes": "One point on AEMO's central scenario, not an average of scenarios. Rounds to the 34 TWh stated in the 2026 ISP report.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_chart_data",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 33.8324772982,
+   "year": 2050
+  },
+  {
+   "basis": "projection_point:AU_NEM_isp2026_accelerated_transition AEMO forecast of data-centre electricity use on Australia's eastern grid (NEM) for financial year 2029-30, 'Accelerated Transition' scenario (2026 ISP), summed from AEMO's five regional forecasts. A forecast, not a measurement, and based on Oxford Economics projections.",
+   "convention_flags": [
+    "documentary",
+    "derived_estimate",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "A3",
+   "notes": "One point on one AEMO scenario, not an average of scenarios. The five-region sum was checked against AEMO's published eastern-grid total.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_iasr_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 12.883687879199998,
+   "year": 2030
+  },
+  {
+   "basis": "projection_point:AU_NEM_isp2026_accelerated_transition AEMO forecast of data-centre electricity use on Australia's eastern grid (NEM) for financial year 2034-35, 'Accelerated Transition' scenario (2026 ISP), summed from AEMO's five regional forecasts. A forecast, not a measurement, and based on Oxford Economics projections.",
+   "convention_flags": [
+    "documentary",
+    "derived_estimate",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "A3",
+   "notes": "One point on one AEMO scenario, not an average of scenarios. The five-region sum was checked against AEMO's published eastern-grid total.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_iasr_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 23.7522868863,
+   "year": 2035
+  },
+  {
+   "basis": "projection_point:AU_NEM_isp2026_accelerated_transition AEMO forecast of data-centre electricity use on Australia's eastern grid (NEM) for financial year 2039-40, 'Accelerated Transition' scenario (2026 ISP), summed from AEMO's five regional forecasts. A forecast, not a measurement, and based on Oxford Economics projections.",
+   "convention_flags": [
+    "documentary",
+    "derived_estimate",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "A3",
+   "notes": "One point on one AEMO scenario, not an average of scenarios. The five-region sum was checked against AEMO's published eastern-grid total.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_iasr_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 31.383542572099998,
+   "year": 2040
+  },
+  {
+   "basis": "projection_point:AU_NEM_isp2026_accelerated_transition AEMO forecast of data-centre electricity use on Australia's eastern grid (NEM) for financial year 2049-50, 'Accelerated Transition' scenario (2026 ISP), summed from AEMO's five regional forecasts. A forecast, not a measurement, and based on Oxford Economics projections.",
+   "convention_flags": [
+    "documentary",
+    "derived_estimate",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "A3",
+   "notes": "One point on one AEMO scenario, not an average of scenarios. The five-region sum was checked against AEMO's published eastern-grid total.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_iasr_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "TWh",
+   "value": 39.9739526527,
+   "year": 2050
+  },
+  {
+   "basis": "annual_energy:AU_NEM_data_centres Data centres' share of annual electricity supplied by Australia's eastern grid (NEM), July 2024 to June 2025 (Oxford Economics, using AEMO's grid total).",
+   "convention_flags": [
+    "facility_level",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "B1",
+   "notes": "A share of annual energy, not of peak demand; the peak share is recorded separately as unavailable.",
+   "region": "AU",
+   "source_id": "au_nem_oxford_economics_dc_energy",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 2.2,
+   "year": 2025
+  },
+  {
+   "basis": "annual_energy:AU_NEM_data_centres Data centres' share of annual electricity supplied by Australia's eastern grid (NEM), July 2018 to June 2019. An earlier point in the same published series as 2025.",
+   "convention_flags": [
+    "facility_level",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "B1",
+   "notes": "A share of annual energy, not of peak demand; the peak share is recorded separately as unavailable.",
+   "region": "AU",
+   "source_id": "au_nem_oxford_economics_dc_energy",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 0.9,
+   "year": 2019
+  },
+  {
+   "basis": "system_peak:AU_NEM_data_centres Data centres' share of peak electricity demand on Australia's eastern grid (NEM). The peak is the whole grid's highest demand at one moment, not the sum of each region's own peak.",
+   "convention_flags": [
+    "capacity_not_consumption",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "B1",
+   "notes": "reason: no one publishes data centres' demand at the moment of the eastern grid's (NEM) peak, so this share cannot be calculated. Capacity figures are not used as a silent substitute.",
+   "region": "AU",
+   "source_id": "au_nem_loader_coded_absence",
+   "tier": 3,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": "no_official_series",
+   "year": 2026
+  },
+  {
+   "basis": "spatial_concentration:AU_NEM_region_share_of_nem_dc_consumption Share of data-centre electricity use on Australia's eastern grid (NEM) located in New South Wales, financial year 2025-26. Taken from AEMO's first forecast year, not measured data. The largest share; forecast to fall to about 53% by 2049-50 as Victoria grows.",
+   "convention_flags": [
+    "derived_estimate",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "B2",
+   "notes": "From AEMO's forecast for 2025-26, not measured data; no measured regional split exists. Shares are of electricity use, not capacity or number of sites. Queensland's figure only reflects known projects.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_iasr_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 70.5592112339,
+   "year": 2026
+  },
+  {
+   "basis": "spatial_concentration:AU_NEM_region_share_of_nem_dc_consumption Share of data-centre electricity use on Australia's eastern grid (NEM) located in Queensland, financial year 2025-26. Taken from AEMO's first forecast year, not measured data. Likely understated, because the forecast only counts known Queensland projects.",
+   "convention_flags": [
+    "derived_estimate",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "B2",
+   "notes": "From AEMO's forecast for 2025-26, not measured data; no measured regional split exists. Shares are of electricity use, not capacity or number of sites. Queensland's figure only reflects known projects.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_iasr_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 1.8256090128,
+   "year": 2026
+  },
+  {
+   "basis": "spatial_concentration:AU_NEM_region_share_of_nem_dc_consumption Share of data-centre electricity use on Australia's eastern grid (NEM) located in South Australia, financial year 2025-26. Taken from AEMO's first forecast year, not measured data.",
+   "convention_flags": [
+    "derived_estimate",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "B2",
+   "notes": "From AEMO's forecast for 2025-26, not measured data; no measured regional split exists. Shares are of electricity use, not capacity or number of sites. Queensland's figure only reflects known projects.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_iasr_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 2.5048533829,
+   "year": 2026
+  },
+  {
+   "basis": "spatial_concentration:AU_NEM_region_share_of_nem_dc_consumption Share of data-centre electricity use on Australia's eastern grid (NEM) located in Tasmania, financial year 2025-26. Taken from AEMO's first forecast year, not measured data.",
+   "convention_flags": [
+    "derived_estimate",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "B2",
+   "notes": "From AEMO's forecast for 2025-26, not measured data; no measured regional split exists. Shares are of electricity use, not capacity or number of sites. Queensland's figure only reflects known projects.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_iasr_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 0.3664985993,
+   "year": 2026
+  },
+  {
+   "basis": "spatial_concentration:AU_NEM_region_share_of_nem_dc_consumption Share of data-centre electricity use on Australia's eastern grid (NEM) located in Victoria, financial year 2025-26. Taken from AEMO's first forecast year, not measured data. Forecast to rise to about 42% by 2049-50.",
+   "convention_flags": [
+    "derived_estimate",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "B2",
+   "notes": "From AEMO's forecast for 2025-26, not measured data; no measured regional split exists. Shares are of electricity use, not capacity or number of sites. Queensland's figure only reflects known projects.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_iasr_workbook",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 24.7438277711,
+   "year": 2026
+  },
+  {
+   "basis": "queued_contracted_requested_capacity:AU_NEM_data_centres_transmission_connection_process Data-centre projects applying to connect to the high-voltage network of Australia's eastern grid (NEM), mid-2026: 17 projects totalling 9.0 GW, as published by AEMO. Not built yet, so never add this to operating capacity. Projects under 5 MW are not tracked.",
+   "convention_flags": [
+    "capacity_not_consumption",
+    "documentary",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "B3",
+   "notes": "AEMO's own total: 7.6 GW applying to connect plus 1.4 GW being implemented. Not built, so never add it to operating capacity (A2). 52% New South Wales, 31% Victoria, 17% South Australia. AEMO only started reporting this in 2026 (5.4 GW in Q1), so it is not yet a trend.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_qed_q2_2026_report",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "GW",
+   "value": 9.0,
+   "year": 2026
+  },
+  {
+   "basis": "annual_carbon_intensity:AU_NEM_cdeii_sent_out Average carbon intensity of electricity produced for Australia's eastern grid (NEM) in the calendar year, from AEMO's official emissions index. Rooftop solar is not included, so this describes electricity supplied through the grid. For 2020 it is calculated from AEMO's quarterly reports of the same index, because no annual file covers that year.",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "derived_estimate",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "C1",
+   "notes": "Sent-out combustion plus fugitive CO₂e from AEMO's quarterly reports because no annual file covers 2020; the same method reproduces 2021-2024 almost exactly. Same series as the other years, not an estimate from neighbouring years.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_qed",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 711.0637,
+   "year": 2020
+  },
+  {
+   "basis": "annual_carbon_intensity:AU_NEM_cdeii_sent_out Average carbon intensity of electricity produced for Australia's eastern grid (NEM) in the calendar year, from AEMO's official emissions index. Rooftop solar is not included, so this describes electricity supplied through the grid.",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "C1",
+   "notes": "Combustion plus fugitive emissions divided by sent-out electricity from AEMO's official index, checked against AEMO's quarterly reports.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_cdeii",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 677.2434,
+   "year": 2021
+  },
+  {
+   "basis": "annual_carbon_intensity:AU_NEM_cdeii_sent_out Average carbon intensity of electricity produced for Australia's eastern grid (NEM) in the calendar year, from AEMO's official emissions index. Rooftop solar is not included, so this describes electricity supplied through the grid.",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "C1",
+   "notes": "Combustion plus fugitive emissions divided by sent-out electricity from AEMO's official index, checked against AEMO's quarterly reports.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_cdeii",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 640.9479,
+   "year": 2022
+  },
+  {
+   "basis": "annual_carbon_intensity:AU_NEM_cdeii_sent_out Average carbon intensity of electricity produced for Australia's eastern grid (NEM) in the calendar year, from AEMO's official emissions index. Rooftop solar is not included, so this describes electricity supplied through the grid.",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "C1",
+   "notes": "Combustion plus fugitive emissions divided by sent-out electricity from AEMO's official index, checked against AEMO's quarterly reports.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_cdeii",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 610.0272,
+   "year": 2023
+  },
+  {
+   "basis": "annual_carbon_intensity:AU_NEM_cdeii_sent_out Average carbon intensity of electricity produced for Australia's eastern grid (NEM) in the calendar year, from AEMO's official emissions index. Rooftop solar is not included, so this describes electricity supplied through the grid.",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "C1",
+   "notes": "Combustion plus fugitive emissions divided by sent-out electricity from AEMO's official index, checked against AEMO's quarterly reports.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_cdeii",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 608.5409,
+   "year": 2024
+  },
+  {
+   "basis": "annual_carbon_intensity:AU_NEM_cdeii_sent_out Average carbon intensity of electricity produced for Australia's eastern grid (NEM) in the calendar year, from AEMO's official emissions index. Rooftop solar is not included, so this describes electricity supplied through the grid.",
+   "convention_flags": [
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "C1",
+   "notes": "Combustion plus fugitive emissions divided by sent-out electricity from AEMO's official index, checked against AEMO's quarterly reports.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_cdeii",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "gCO₂e/kWh",
+   "value": 574.5076,
+   "year": 2025
+  },
+  {
+   "basis": "derived:AU_NEM_A1_x_C1_financial_year FY ending June 2025. NEM facility electricity × AEMO sent-out combustion and fugitive CO₂e intensity for the same months.",
+   "convention_flags": [
+    "derived_estimate",
+    "facility_level",
+    "attributional",
+    "annual_carbon_intensity",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "C2",
+   "notes": "Uses AEMO CDEII sent-out combustion plus fugitive CO₂e for the same July-June months as the electricity use. Rounded to 2 significant figures. Metered use already includes cooling.",
+   "region": "AU",
+   "source_id": "au_nem_oxford_economics_dc_energy",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "MtCO₂e/yr",
+   "value": 2.2,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:AU_NEM_isp2026_chartdata_2024_25 fuel=Black coal; share of electricity generated on Australia's eastern grid (NEM), July 2024 to June 2025 (AEMO 2026 ISP). Actual generation, not capacity; battery and pumped-hydro output are excluded.",
+   "convention_flags": [
+    "attributional",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "D1",
+   "notes": "Actual 2024-25 generation from AEMO's 2026 ISP chart data. Share of electricity generated, not capacity; battery and pumped-hydro output are excluded.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_chart_data",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 39.8079493786,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:AU_NEM_isp2026_chartdata_2024_25 fuel=Brown coal; share of electricity generated on Australia's eastern grid (NEM), July 2024 to June 2025 (AEMO 2026 ISP). Actual generation, not capacity; battery and pumped-hydro output are excluded.",
+   "convention_flags": [
+    "attributional",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "D1",
+   "notes": "Actual 2024-25 generation from AEMO's 2026 ISP chart data. Share of electricity generated, not capacity; battery and pumped-hydro output are excluded.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_chart_data",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 14.0975887286,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:AU_NEM_isp2026_chartdata_2024_25 fuel=Mid-merit gas; share of electricity generated on Australia's eastern grid (NEM), July 2024 to June 2025 (AEMO 2026 ISP). Actual generation, not capacity; battery and pumped-hydro output are excluded.",
+   "convention_flags": [
+    "attributional",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "D1",
+   "notes": "Actual 2024-25 generation from AEMO's 2026 ISP chart data. Share of electricity generated, not capacity; battery and pumped-hydro output are excluded.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_chart_data",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 2.389531576,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:AU_NEM_isp2026_chartdata_2024_25 fuel=Flexible gas; share of electricity generated on Australia's eastern grid (NEM), July 2024 to June 2025 (AEMO 2026 ISP). Actual generation, not capacity; battery and pumped-hydro output are excluded.",
+   "convention_flags": [
+    "attributional",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "D1",
+   "notes": "Actual 2024-25 generation from AEMO's 2026 ISP chart data. Share of electricity generated, not capacity; battery and pumped-hydro output are excluded.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_chart_data",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 2.6462466407,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:AU_NEM_isp2026_chartdata_2024_25 fuel=Hydro; share of electricity generated on Australia's eastern grid (NEM), July 2024 to June 2025 (AEMO 2026 ISP). Actual generation, not capacity; battery and pumped-hydro output are excluded.",
+   "convention_flags": [
+    "attributional",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "D1",
+   "notes": "Actual 2024-25 generation from AEMO's 2026 ISP chart data. Share of electricity generated, not capacity; battery and pumped-hydro output are excluded.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_chart_data",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 5.782333378,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:AU_NEM_isp2026_chartdata_2024_25 fuel=Onshore wind; share of electricity generated on Australia's eastern grid (NEM), July 2024 to June 2025 (AEMO 2026 ISP). Actual generation, not capacity; battery and pumped-hydro output are excluded.",
+   "convention_flags": [
+    "attributional",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "D1",
+   "notes": "Actual 2024-25 generation from AEMO's 2026 ISP chart data. Share of electricity generated, not capacity; battery and pumped-hydro output are excluded.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_chart_data",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 14.396395813,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:AU_NEM_isp2026_chartdata_2024_25 fuel=Utility solar; share of electricity generated on Australia's eastern grid (NEM), July 2024 to June 2025 (AEMO 2026 ISP). Actual generation, not capacity; battery and pumped-hydro output are excluded.",
+   "convention_flags": [
+    "attributional",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "D1",
+   "notes": "Actual 2024-25 generation from AEMO's 2026 ISP chart data. Share of electricity generated, not capacity; battery and pumped-hydro output are excluded.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_chart_data",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 7.812926413,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:AU_NEM_isp2026_chartdata_2024_25 fuel=Rooftop solar and other small-scale solar; share of electricity generated on Australia's eastern grid (NEM), July 2024 to June 2025 (AEMO 2026 ISP). Actual generation, not capacity; battery and pumped-hydro output are excluded.",
+   "convention_flags": [
+    "attributional",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "D1",
+   "notes": "Actual 2024-25 generation from AEMO's 2026 ISP chart data. Share of electricity generated, not capacity; battery and pumped-hydro output are excluded.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_chart_data",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 12.8931093976,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:AU_NEM_isp2026_chartdata_2024_25 fuel=Biomass; share of electricity generated on Australia's eastern grid (NEM), July 2024 to June 2025 (AEMO 2026 ISP). Actual generation, not capacity; battery and pumped-hydro output are excluded.",
+   "convention_flags": [
+    "attributional",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "D1",
+   "notes": "Actual 2024-25 generation from AEMO's 2026 ISP chart data. Share of electricity generated, not capacity; battery and pumped-hydro output are excluded.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_chart_data",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 0.1739186745,
+   "year": 2025
+  },
+  {
+   "basis": "annual_generation_share:AU_NEM_isp2026_chartdata_2024_25 fuel=Offshore wind; share of electricity generated on Australia's eastern grid (NEM), July 2024 to June 2025 (AEMO 2026 ISP). Actual generation, not capacity; battery and pumped-hydro output are excluded.",
+   "convention_flags": [
+    "attributional",
+    "boundary_au_nem"
+   ],
+   "indicator_id": "D1",
+   "notes": "Actual 2024-25 generation from AEMO's 2026 ISP chart data. Share of electricity generated, not capacity; battery and pumped-hydro output are excluded.",
+   "region": "AU",
+   "source_id": "au_nem_aemo_isp_2026_chart_data",
+   "tier": 2,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "%",
+   "value": 0.0,
+   "year": 2025
+  },
+  {
+   "basis": "climate_zone_3A_4C:AU_NEM_Sydney_Melbourne Typical energy efficiency (PUE) of a large modern data centre in Sydney's and Melbourne's climates.",
+   "convention_flags": [],
+   "indicator_id": "D2",
+   "notes": "Sydney is warm and humid; Melbourne is milder with more free cooling. The central value weights the two cities by their share of data-centre electricity use (about 74% Sydney, 26% Melbourne). Range 1.086045 to 1.251084; any PUE used elsewhere must stay inside it.",
+   "region": "AU",
+   "source_id": "lei_masanet_2022_dataset",
+   "tier": 3,
+   "unc_high": 1.251084,
+   "unc_low": 1.086045,
+   "unit": "PUE band",
+   "value": 1.179194,
+   "year": 2022
+  },
+  {
+   "basis": "aqueduct40_baseline_annual_bws:AU_NEM_province_load_weighted Water-stress level across the eastern grid's states, weighted by where data centres use electricity (WRI Aqueduct).",
+   "convention_flags": [],
+   "indicator_id": "D3a",
+   "notes": "Shows how stressed local water sources are, not how much water data centres use. State level only: Sydney's and Melbourne's own catchments cannot be isolated, and about a sixth of the weighted area is highly stressed. Arid areas are left out. Weighted score 1.41; three different weightings give the same class.",
+   "region": "AU",
+   "source_id": "wri_aqueduct40_baseline",
+   "tier": 3,
+   "unc_high": null,
+   "unc_low": null,
+   "unit": "Aqueduct stress class",
+   "value": "Low - Medium (10-20%)",
+   "year": 2023
+  }
+ ],
+ "source_ids": [
+  "au_nem_aemo_cdeii",
+  "au_nem_aemo_cdeii_procedures",
+  "au_nem_aemo_esoo_2025_workbook",
+  "au_nem_aemo_isp_2026",
+  "au_nem_aemo_isp_2026_chart_data",
+  "au_nem_aemo_isp_2026_iasr_workbook",
+  "au_nem_aemo_qed",
+  "au_nem_aemo_qed_q1_2026_report",
+  "au_nem_aemo_qed_q2_2026_report",
+  "au_nem_aemo_qed_reports_2020",
+  "au_nem_aemo_qed_reports_2021_2025",
+  "au_nem_aemo_vapr_2025",
+  "au_nem_electranet_network_capacity_connections_2029",
+  "au_nem_loader_coded_absence",
+  "au_nem_oxford_economics_dc_energy"
+ ],
+ "warnings": []
+}
