@@ -29,7 +29,7 @@ The thesis has three software artefacts. Each artefact answers one research ques
 |---|---|
 | [`rq1-ai-fleet`](https://github.com/Niteshns/rq1-ai-fleet) | Estimates the annual electricity use of AI accelerators worldwide |
 | `rq2-regional-grid` (this repository) | Collects eleven indicators on data centres and the electricity system in four regions |
-| `rq3-sim` | Adds an AI factory to a region and calculates its impact |
+| [`rq3-sim`](https://github.com/Niteshns/rq3-scenario-analyser) | Adds an AI factory to a region and calculates its impact |
 
 The scenario analyser in `rq3-sim` uses the regional records, published grid figures and comparison rules from this repository. We use the power usage effectiveness (PUE) of 1.18 from `rq1-ai-fleet` as the central value for Ireland. We copied these values by hand. The artefacts do not share code, so each repository can be installed, run and tested on its own.
 

@@ -603,18 +603,6 @@ def main() -> int:
         print(f"WARNING: {warning}")
     print(f"records: {records_path}")
     print(f"summary: {summary_path}")
-    print(
-        f"{REGION_LABEL} emits every contract indicator from real data. ONE coded "
-        "absence remains - B1 on the PEAK basis, which contract section 3 B1 "
-        "licenses as a legitimate absence because AEMO publishes no NEM "
-        "coincident data-centre peak. AU was CROSSED into rq3-sim on "
-        "2026-09-01 with that absence carried across as a reported finding; "
-        "the crossing protocol is still a manual copy and this loader still "
-        "states the position rather than granting permission, so re-running "
-        "it does not re-cross anything. If this file's output has changed, "
-        "the copy in rq3-sim/inputs/baselines/ is now stale until someone "
-        "copies it again - scripts/checks/baseline_sync.py is what notices."
-    )
     return 0
 
 
